@@ -72,7 +72,7 @@ Neue Raumeinheiten können mithilfe des Buttons ![Buttonerstellen](https://user-
 			- Namespace
 				- Namespace des Featuretypes. Kann unausgefüllt bleiben
 - CRS*:
-	- Alle Quellformate benötigen Angaben zum CRS (coordinate reference system). Dieses Koordinatenreferenzsystem wird meist mithilfe von EPSG Codes angegeben
+	- Alle Quellformate benötigen Angaben zum CRS (coordinate reference system). Dieses Koordinatenreferenzsystem wird meist mithilfe von EPSG Codes angegeben.
 		- Bsp.: EPSG: 4326
 - Datenquelltyp:*
 	- Hier kann in einer Dropdown-Liste ausgewählt werden, aus welcher Datenquelle die Raumeinheit importiert werden soll.
