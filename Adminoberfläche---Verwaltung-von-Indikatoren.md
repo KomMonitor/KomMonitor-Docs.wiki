@@ -6,16 +6,16 @@ Sowohl zur transparenten Dokumentation als auch zur einwandfreien technischen Zu
 - Indikatorname*:
 	- Name des Indikators, wie er in der Auswahl von Indikatoren in KomMonitor angezeigt wird. Das Tupel aus 'Indikatorname', 'Indikatoren-Typ' und optionaler 'Merkmalsausprägung' muss eindeutig sein.
 - Kürzel/Kennzeichen:
-	- Optionales Kürzel des Indikators, falls vorhanden.
+	- Optionales Kürzel des Indikators, falls vorhanden. Ein eindeutiges Kürzel kann sehr hilfreich sein, um den Indikator in umfangreichen Katalogen wiederzufinden. 
 - Indikatoren-Typ*:
 	- Typ des Indikators. Folgende Typen stehen dabei zur Auswahl:
 		- Status Indikator (absolut): Indikator liegt in absoluten Werten für einen bestimmten Zeitpunkt vor
-		- Status Indikator (relativ): Indikator liegt in relativen Werten einen bestimmten Zeitpunkt vor
+		- Status Indikator (relativ): Indikator liegt in relativen Werten für einen bestimmten Zeitpunkt vor
 		- Dynamik Indikator (absolut): Indikator liegt in absoluten Werten für ein Zeitintervall vor (Bsp: Veränderung X im Vergleich zum Zeitpunkt vor 5 Jahren)
 		- Dynamik Indikator (relativ): Indikator liegt in relativen Werten für ein Zeitintervall vor (Bsp: Prozentuale Veränderung X im Vergleich zum Zeitpunkt vor 5 Jahren in Prozent)
 			- Wichtige Anmerkung: Hierbei ist es irrelevant, ob die Maßeinheit des Indikators in Prozent vorliegt. Wenn ein Indikator zum Zeitpunkt 1 bei 20% liegt und zum Zeitpunkt2 bei 40%, so erhält man eine absolute Zunahme von 20% aber eine relative Zunahme von 100%!
-		- Status Indikator (standardized): Standardisierte Version eines absoluten Status Indikators
-		- Dynamik Indikator (standardized): Standardisierte Version eines absoluten Status Indikators
+		- Status Indikator (standardized): Standardisierte Version eines Status Indikators
+		- Dynamik Indikator (standardized): Standardisierte Version eines Dynamik Indikators
 - Merkmalsausprägung:
 	- Angabe, wenn mehrere Indikatoren mit gleichen Namen, aber unterschiedlichen Merkmals angelegt werden sollen (bspw. Einwohnerzahl männlich, Einwohnerzahl weiblich, Einwohnerzahl diverse)
 - Einheit*:
