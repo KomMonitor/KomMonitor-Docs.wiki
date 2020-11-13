@@ -73,7 +73,7 @@ Das Adminportal von KomMonitor verfügt über eine Funktion, mit der eingespielt
 Die Metadaten eines Indikators können durch einen Klick auf ![MetadatenImportButton](https://user-images.githubusercontent.com/57705514/98665773-642ba280-234c-11eb-9faf-4ac066dbd1e0.png) neben der jeweiligen Raumeinheit editiert werden. Dort können sämtliche oben dargestellte Metadaten verändert oder ergänzt werden. Auch hier besteht die Möglichkeit, Metadaten zu exportieren respektive zu importieren. 
 
 ## Anlegen eines neuen Indikators
-Neue Indikatoren können mithilfe des Buttons Buttonerstellen.pngim System angelegt werden. Ein Klick auf diesen Button führt den Nutzer zu einer Oberfläche, in der zunächst die Metadaten der Indikatoren angegeben werden müssen. Ist ein ähnlicher Indikator bereits vorhanden, kann man sich mit dem Ex- und Import der Metadaten die Arbeit erleichtern. 
+Neue Indikatoren können mithilfe des Buttons ![Buttonerstellen](https://user-images.githubusercontent.com/57705514/98667429-abb32e00-234e-11eb-849c-9f002fb8f19a.png) im System angelegt werden. Ein Klick auf diesen Button führt den Nutzer zu einer Oberfläche, in der zunächst die Metadaten der Indikatoren angegeben werden müssen. Ist ein ähnlicher Indikator bereits vorhanden, kann man sich mit dem Ex- und Import der Metadaten die Arbeit erleichtern. 
 
 Sind alle Metadaten eingetragen, so kann im nächsten Fenster die Themenhierarchie des Indikators bestimmt werden. Dabei muss mindestens das Hauptthema gewählt werden. Vorhandene Unterthemen erscheinen nach Auswahl eines Hauptthemas. Insgesamt sind bis zu vier Themen-Ebenen erlaubt. Das Aufklappen der darunterliegenden Box ermöglicht die Verwaltung des Themenkatalogs, sodass gegebenenfalls neue Themen oder Unterthemen angelegt werden können.
 
