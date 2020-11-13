@@ -5,5 +5,5 @@ Die Adminoberfläche ist gegliedert in:
 
 * [Nutzer und Rollenverwaltung](../wiki/Adminoberfläche---Nutzer-und-Rollenverwaltung)
 * [Themenverwaltung](../wiki/Adminoberfläche---Themenverwaltung)
-* [Geodatenverwaltung](../wiki/Adminoberfläche---Geodatenverwaltung)
+* [Geodatenverwaltung](../wiki/Adminoberfläche-Geodatenverwaltung)
 * [Skripverwaltung](../wiki/Adminoberfläche---Skriptverwaltung)
