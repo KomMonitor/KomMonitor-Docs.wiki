@@ -81,9 +81,7 @@ Neue Georessourcen können mithilfe des Buttons ![Buttonerstellen](https://user-
 - Lebenszeit-Ende Attributname:
 	- Eintrag nur, falls die räumlichen Features über ein Attribut für den Lebenszeitraum (Ende) verfügen.
 
-## Mapping Export & Import
-Mithilfe des Buttons ![Button_Mappingexport](https://user-images.githubusercontent.com/57705514/98669642-ebc7e000-2351-11eb-9000-7fa75ab223db.png) können die Angaben über die Georessource in einem GeoJson exportiert und für zukünftige Implementierungen genutzt werden. 
-Liegt zu einer Georessource ein GeoJson mit der für KomMonitor benötigten Struktur vor, so kann mithilfe des Buttons: ![Button_Mappingimport](https://user-images.githubusercontent.com/57705514/98669647-ecf90d00-2351-11eb-8e67-d5694a06a598.png) die gesamten Mapping-Informationen einer Georessource per Klick importiert werden. Sämtliche Felder der zu den Angaben der Georessource werden somit aus dem GeoJson ausgelesen und automatisch im Portal ausgefüllt. 
+Die angegebenen Informationen zum Mapping einer Georessource können zudem sowohl exportiert als auch impoertiert werden. Näheres dazu finden sie unter: [Mapping Export & Import](../wiki/Mapping-Export-&-Import).
 
 ## Georessourcen: Features Fortführen: 
 Georessourcen können über einen bestimmten Gültigkeitszeitraum verfügen. Gibt es Veränderungen im räumlichen Datensatz, beispielsweise wenn neue Standorte hinzugekommen sind, so kann dies mithilfe der Funktion ‚Features fortführen‘ (![Feature_fortführen](https://user-images.githubusercontent.com/57705514/98670079-714b9000-2352-11eb-84e9-052b5f3242cf.png)) in KomMonitor übertragen werden. Der Nutzer erhält in dieser Funktion zunächst eine Übersicht der Features der ausgewählten Georessource. Im nächsten Schritt erfolgt das Mapping, bei dem Angaben über den aktualisierten räumlichen Datensatz, aus dem die Features importiert werden, gemacht werden. Die Gültigkeitszeiträume, die in diesem Schritt angelegt werden, bestimmen ab wann die neue aktualisierte Version der Georessource in KomMonitor angezeigt wird. So wird ermöglicht, zeitliche Veränderungen von Punkt-, Linien-, und Flächendaten darzustellen und zu monitoren. 
