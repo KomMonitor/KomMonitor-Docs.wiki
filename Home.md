@@ -3,7 +3,7 @@ Willkommen zu **KomMonitor** - dem open-source Monitoringwerkzeug zur integriert
 
 Dieses Wiki ist dient der Dokumentation für Entwickler, die mit dem KomMonitor-Projekt arbeiten oder dazu beitragen.
 
-[[/images/Test.png]]
+[[/Images/Test.png]]
 
 # Quick Navigation
 
