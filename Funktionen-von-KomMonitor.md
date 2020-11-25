@@ -1,3 +1,5 @@
+KomMonitor verfügt über gängige Analysetools zur Interpretations- und Entscheidungsunterstützung verschiedener Daten. Neben der Auswahl der Indikatoren und Georessourcen in Form von Points of Interest, Lines of Interest sowie Areas of Interest verfügt KomMonitor über eine Reihe an verschiedenen Funktionen die hier vorgestellt werden
+
 
 ## Darstellungsfilter
 
