@@ -50,27 +50,8 @@ Sowohl zur transparenten Dokumentation als auch zur einwandfreien technischen Zu
 - Bemerkung
 	- Optionale Bemerkung
 
-## Indikatoren: Metadaten exportieren & importieren
-Das Adminportal von KomMonitor verfügt über eine Funktion, mit der eingespielte Metadaten exportiert werden können. Diese können somit im Format GeoJson abgespeichert werden und für zukünftige Implementierungen genutzt werden. Der Export kann über folgenden Button abgerufen werden: ![MetadatenExportButton](https://user-images.githubusercontent.com/57705514/98665771-63930c00-234c-11eb-8ff8-fbb6d8d9940b.png) . Eine Vorlage zur Struktur der GeoJson kann im Portal heruntergeladen werden oder hier eingesehen werden:
 
-```JSON{
-	"metadata": {
-		"note": "an optional note",
-		"literature": "optional text about literature",
-		"updateInterval": "YEARLY|HALF_YEARLY|QUARTERLY|MONTHLY|ARBITRARY",
-		"sridEPSG": 4326,
-		"datasource": "text about data source",
-		"contact": "text about contact details",
-		"lastUpdate": "YYYY-MM-DD",
-		"description": "description about spatial unit dataset",
-		"databasis": "text about data basis"
-	},
-	"nextLowerHierarchyLevel": "Name of lower hierarchy level",
-	"spatialUnitLevel": "Name of spatial unit dataset",
-	"nextUpperHierarchyLevel": "Name of upper hierarchy level"
-}
-```
-Die Metadaten eines Indikators können durch einen Klick auf ![MetadatenImportButton](https://user-images.githubusercontent.com/57705514/98665773-642ba280-234c-11eb-9faf-4ac066dbd1e0.png) neben der jeweiligen Raumeinheit editiert werden. Dort können sämtliche oben dargestellte Metadaten verändert oder ergänzt werden. Auch hier besteht die Möglichkeit, Metadaten zu exportieren respektive zu importieren. 
+Metadaten können in KomMonitor zudem exportiert und importiert werden. Näheres finden Sie unter: [Metadaten exportieren und importieren](../wiki/Metadaten-exportieren-und-Importieren)
 
 ## Anlegen eines neuen Indikators
 Neue Indikatoren können mithilfe des Buttons ![Buttonerstellen](https://user-images.githubusercontent.com/57705514/98667429-abb32e00-234e-11eb-849c-9f002fb8f19a.png) im System angelegt werden. Ein Klick auf diesen Button führt den Nutzer zu einer Oberfläche, in der zunächst die Metadaten der Indikatoren angegeben werden müssen. Ist ein ähnlicher Indikator bereits vorhanden, kann man sich mit dem Ex- und Import der Metadaten die Arbeit erleichtern. 
