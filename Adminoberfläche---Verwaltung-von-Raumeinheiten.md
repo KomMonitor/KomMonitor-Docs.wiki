@@ -26,30 +26,8 @@ Die in KomMonitor verwendeten Raumeinheiten verfügen zur genauen Zuordnung wie 
 	- Optionale Angaben zu Literatur
 - Bemerkung
 
-## Raumeinheiten: Metadaten exportieren und importieren
-Das Adminportal von KomMonitor verfügt über eine Funktion, mit der eingespielte Metadaten exportiert werden können. Diese können somit im Format GeoJson abgespeichert werden und für zukünftige Implementierungen genutzt werden. Der Export kann über folgenden Button abgerufen werden: ![MetadatenExportButton](https://user-images.githubusercontent.com/57705514/98665771-63930c00-234c-11eb-8ff8-fbb6d8d9940b.png). Eine Vorlage zur Struktur der GeoJson kann im Portal heruntergeladen werden oder hier eingesehen werden:
 
-```JSON{
-	"metadata": {
-		"note": "an optional note",
-		"literature": "optional text about literature",
-		"updateInterval": "YEARLY|HALF_YEARLY|QUARTERLY|MONTHLY|ARBITRARY",
-		"sridEPSG": 4326,
-		"datasource": "text about data source",
-		"contact": "text about contact details",
-		"lastUpdate": "YYYY-MM-DD",
-		"description": "description about spatial unit dataset",
-		"databasis": "text about data basis"
-	},
-	"nextLowerHierarchyLevel": "Name of lower hierarchy level",
-	"spatialUnitLevel": "Name of spatial unit dataset",
-	"nextUpperHierarchyLevel": "Name of upper hierarchy level"
-}
-```
-
-Liegt zu einer Raumeinheit ein GeoJson mit der für KomMonitor benötigten Struktur vor, so kann mithilfe des Buttons:![MetadatenImportButton](https://user-images.githubusercontent.com/57705514/98665773-642ba280-234c-11eb-9faf-4ac066dbd1e0.png)
- die gesamten Metadaten einer Raumeinheit per Klick importiert werden. Sämtliche Felder der Metadaten werden somit aus dem GeoJson ausgelesen und automatisch im Portal ausgefüllt. 
-
+Metadaten können in KomMonitor zudem exportiert und importiert werden. Näheres finden Sie unter: [Metadaten exportieren und importieren](../wiki/Metadaten-exportieren-und-Importieren)
 
 ## Anlegen einer neuen Raumeinheit
 Neue Raumeinheiten können mithilfe des Buttons ![Buttonerstellen](https://user-images.githubusercontent.com/57705514/98667429-abb32e00-234e-11eb-849c-9f002fb8f19a.png) im System angelegt werden. Ein Klick auf diesen Button führt den Nutzer zu einer Oberfläche, in der zunächst die Metadaten der Raumeinheit angegeben werden müssen. Sind alle Metadaten eingetragen kann nun das Mapping angelegt werden. Dort müssen Angaben über den räumlichen Datensatz, aus dem die Features importiert werden, gemacht werden. Die folgende Übersicht bietet eine Erläuterung aller Felder zum Mapping einer Raumeinheit. Die mit einem Sternchen (*) markierten Felder sind Pflichtangaben, die zur erfolgreichen Einspielung einer Raumeinheit in das System zwingend notwendig sind.
