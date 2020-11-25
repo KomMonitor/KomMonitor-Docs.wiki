@@ -1,3 +1,0 @@
-radgadagagdsadgf
-
-![](Images/Test.png)
