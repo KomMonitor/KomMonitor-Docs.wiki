@@ -11,3 +11,14 @@ Dieses Wiki ist dient der Dokumentation für Entwickler, die mit dem KomMonitor-
 |  [Über das Portal](../wiki/KomMonitor-Übersicht)  | [Projekt & Community](../wiki/Projekt-&-Community-Übersicht)   | [Setup Guide](../wiki/Setup-Guide)  | [Technische Dokumentation](../wiki/Technische-Dokumentation) |
 |  Allgemeine Informationen über das Portal, die Funktionen und Zielsetzungen  |   Informationen über das Projekt, die Community und den Förderhintergrund   | Eine Step-by-Step Anleitung zur Implementierung von KomMonitor |   Detaillierte technische Dokumentation von KomMonitor   |
 
+
+# Kontakt
+
+|    Name   |   Organisation    |    Mail    |
+| ------------- |-------------| -----|
+| Christian Danowski-Buhren | Bochum University of Applied Sciences | christian.danowski-buhren@hs-bochum.de |
+| Andreas Wytzisk  | Bochum University of Applied Sciences | Andreas-Wytzisk@hs-bochum.de |
+| Sebastian Drost | Bochum University of Applied Sciences | Sebastian.Drost@hs-bochum.de | 
+| Marcel Schonlau | Bochum University of Applied Sciences | Marcel.Schonlau@hs-bochum.de | 
+| Marvin Guth | Bochum University of Applied Sciences | Marvin.Guth@hs-bochum.de | 
+
