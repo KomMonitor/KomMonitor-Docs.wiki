@@ -1,5 +1,5 @@
 # Indikatorenframework
 
 * [Leitindikatoren](../wiki/Leitindikatoren)
-* [Skriptbasierte Indikatorenberechnung](../wiki/Skriptbasierte Indikatorenberechnung)
+* [Skriptbasierte Indikatorenberechnung] (../wiki/Skriptbasierte Indikatorenberechnung)
 
