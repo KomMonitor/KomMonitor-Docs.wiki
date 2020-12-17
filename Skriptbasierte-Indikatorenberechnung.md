@@ -1,5 +1,13 @@
 Die Berechnung von Indikatoren kann anhand von Berechnungsskripten automatisiert werden. Diese Berechnungsskripte werden in der Programmiersprache JavaScript verfasst und haben einen standardisierten Aufbau. Neue Berechnungen können auf Basis der räumlichen Daten angelegt werden, die bereits in KomMonitor integriert wurden, d. h. sowohl Indikatoren als auch Georessourcen (Punkt-, Linien- oder Flächendaten) sind hierfür nutzbar. Eine Reihe generischer Skripte kann bereits direkt in der Administrationsoberfläche im Bereich Skriptverwaltung als Vorlage ausgewählt und für neue Berechnungen verwendet werden. Für darüberhinausgehende, komplexere Berechnungen oder methodisch abweichende Ansätze muss hingegen eigener Code geschrieben werden. Neben der technischen Dokumentation, in der die vorhandenen Berechnungsmethoden erläutert werden, werden nachfolgend zwei inhaltliche Beispiele ausgeführt, die ein exemplarisches Vorgehen veranschaulichen.
 
-# Zwei Indikatoren verrechnen
+# Zwei Indikatoren subtrahieren
+Als Beispiel wird die **Natürliche Bevölkerungsentwicklung** aus dem Themenfeld _Demografie_ berechnet:
+```
+Natürliche Bevölkerungsentwicklung = Geburtenzahl - Sterbefälle
+``` 
+
+
+
+
 
 # Indikatoren aus Georessourcen ableiten
