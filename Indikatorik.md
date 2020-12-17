@@ -1,0 +1,4 @@
+# Indikatorenframework
+
+* Leitindikatoren
+* Skriptbasierte Indikatorenberechnung
