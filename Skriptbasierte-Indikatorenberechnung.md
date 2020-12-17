@@ -5,9 +5,7 @@ Als Beispiel wird die **Natürliche Bevölkerungsentwicklung** aus dem Themenfel
 ```
 Natürliche Bevölkerungsentwicklung = Geburtenzahl - Sterbefälle
 ``` 
-
-
-
+Um diese per Skript berechnen zu lassen, muss zunächst ein neuer Indikator angelegt werden.
 
 
 # Indikatoren aus Georessourcen ableiten
