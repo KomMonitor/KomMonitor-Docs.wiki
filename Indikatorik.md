@@ -1,4 +1,4 @@
 # Indikatorenframework
 
-* [Leitindikatoren](/Leitindikatoren)
+* [Leitindikatoren](../Leitindikatoren)
 * Skriptbasierte Indikatorenberechnung
