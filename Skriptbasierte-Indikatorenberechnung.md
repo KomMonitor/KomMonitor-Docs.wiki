@@ -5,7 +5,7 @@ Als Beispiel wird die **Natürliche Bevölkerungsentwicklung** aus dem Themenfel
 ```
 Natürliche Bevölkerungsentwicklung = Geburtenzahl - Sterbefälle
 ``` 
-Um dies per Skript berechnen zu lassen, muss zunächst ein [neuer Indikator angelegt](https://github.com/KomMonitor/KomMonitor-Docs/wiki/Adminoberfl%C3%A4che---Verwaltung-von-Indikatoren#anlegen-eines-neuen-indikators) werden, der als **Zielindikator** für das Berechnungsergebnis verwendet werden kann.
+Um die Berechnung per Skript durchführen zu lassen, muss zunächst ein [neuer Indikator angelegt](https://github.com/KomMonitor/KomMonitor-Docs/wiki/Adminoberfl%C3%A4che---Verwaltung-von-Indikatoren#anlegen-eines-neuen-indikators) werden, der als **Zielindikator** für das Berechnungsergebnis verwendet werden kann. Zur Subtraktion von Indikatoren kann auf eine Vorlage[verlinken] zurückgegriffen werden.
 
 
 # Indikatoren aus Georessourcen ableiten
