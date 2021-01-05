@@ -12,5 +12,5 @@ Das in KomMonitor implementierte Indikatorenframework ermöglicht es, auf jeder 
 
 ## Links
 * [zu den Leitindikatoren](../wiki/Leitindikatoren)
-* [zur skriptbasierte Indikatorenberechnung](../wiki/Skriptbasierte-Indikatorenberechnung)
+* [zur skriptbasierten Indikatorenberechnung](../wiki/Skriptbasierte-Indikatorenberechnung)
 
