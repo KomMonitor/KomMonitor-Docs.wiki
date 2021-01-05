@@ -1,9 +1,10 @@
 # Home - Das Webportal KomMonitor
+
 Willkommen zu **KomMonitor** - dem open-source Monitoringwerkzeug zur integrierten Stadtentwicklung
 
 Dieses Wiki ist dient der Dokumentation für Entwickler, die mit dem KomMonitor-Projekt arbeiten oder dazu beitragen.
 
-# Quick Navigation
+## Quick Navigation
 
 |  Über das Portal  |  Projekt & Community | Indikatorik  |  Setup Guide    |  Technische Dokumentation   |
 | :-------------:|:-----------: | :-------------: | :------------------: | :-------------: |
@@ -11,14 +12,12 @@ Dieses Wiki ist dient der Dokumentation für Entwickler, die mit dem KomMonitor-
 |  [Über das Portal](../wiki/KomMonitor-Übersicht)  | [Projekt & Community](../wiki/Projekt-&-Community-Übersicht)   |  [Indikatorik](../wiki/Indikatorik) | [Setup Guide](../wiki/Setup-Guide)  | [Technische Dokumentation](../wiki/Technische-Dokumentation) |
 |  Allgemeine Informationen über das Portal, die Funktionen und Zielsetzungen  |   Informationen über das Projekt, die Community und den Förderhintergrund   | Erläuterung des Indikatorensystems, der Methodik zur Herleitung von Leitindikatoren und zur Berechnung von Indikatoren | Eine Step-by-Step Anleitung zur Implementierung von KomMonitor |   Detaillierte technische Dokumentation von KomMonitor   |
 
-
-# Kontakt
+## Kontakt
 
 |    Name   |   Organisation    |    Mail    |
 | ------------- |-------------| -----|
 | Christian Danowski-Buhren | Bochum University of Applied Sciences | christian.danowski-buhren@hs-bochum.de |
 | Andreas Wytzisk  | Bochum University of Applied Sciences | Andreas-Wytzisk@hs-bochum.de |
-| Sebastian Drost | Bochum University of Applied Sciences | Sebastian.Drost@hs-bochum.de | 
-| Marcel Schonlau | Bochum University of Applied Sciences | Marcel.Schonlau@hs-bochum.de | 
-| Marvin Guth | Bochum University of Applied Sciences | Marvin.Guth@hs-bochum.de | 
-
+| Sebastian Drost | Bochum University of Applied Sciences | Sebastian.Drost@hs-bochum.de |
+| Marcel Schonlau | Bochum University of Applied Sciences | Marcel.Schonlau@hs-bochum.de |
+| Marvin Guth | Bochum University of Applied Sciences | Marvin.Guth@hs-bochum.de |
