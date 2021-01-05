@@ -1,0 +1,4 @@
+# Systematik
+# Indizes
+# Aggregationsmethodik
+# Interpetationshinweise
