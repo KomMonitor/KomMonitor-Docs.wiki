@@ -4,7 +4,8 @@ Entsprechend der inhaltlichen Schwerpunktsetzung einzelner Themenbereiche des Ko
 Unterscheiden lassen sich Leitindikatoren 1. und 2. Ordnung.
 **Leitindikatoren 1. Ordnung** dienen dazu, multiple Problemlagen innerhalb des Stadtgebietes kartographisch zu visualisieren. Bei den Leitindikatoren 1. Ordnung handelt es sich um die **Aggregation**, also die rechnerische Zusammenfassung einer Reihe von **Indikatoren 2. Ordnung**, die sich wiederum aus den eigenständigen Indikatoren berechnen.
 
-
+<p align="center">
+<img width="657" alt="Abbildung_Wiki" src="https://user-images.githubusercontent.com/75479116/104196244-d5a6d080-5423-11eb-9ba4-1f0087428f17.PNG">
 
 # Indizes
 
