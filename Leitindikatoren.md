@@ -10,12 +10,16 @@ Unterscheiden lassen sich Leitindikatoren 1. und 2. Ordnung.
 
 
 
-# Aggregationsmethodik
+# Aggregationsmethodik - Normierung
 Da die Werte der Indikatoren 2. Ordnung über unterschiedliche Variationsbreiten und Einheiten verfügen, ist es erforderlich, diese im Vorfeld der Aggregation zu Leitindikatoren 1. Ordnung zu normieren, was einer Verzerrung zugunsten/zulasten eines bestimmten Indikators entgegenwirkt.
 
 Eine **Normierung** in Form einer einheitlichen Variationsweite der Leitindikatoren 2. Ordnung wird durch die Vergabe von Rangplätzen erreicht. Hierbei werden die Wertausprägungen aller Raumeinheiten für jeden Leitindikator 2. Ordnung in eine **Rangfolge** gebracht. Die Raumeinheit mit der inhaltlich am schlechtesten zu wertenden Ausprägung erhält dabei den Rang 1, wohingegen die Raumeinheit mit der besten Wertausprägung den höchsten Rang (n = Anzahl der Raumeinheiten) erhält. Damit sind die Variationsweiten für alle Leitindikatoren 2. Ordnung gleich. 
 
-Um nun im Weiteren für die Leitindikatoren 1. Ordnung letztendlich einen übersichtlichen, standardisierten Wertebereich zu erzeugen, werden die Werte der Leitindikatoren 2. Ordnung noch vor der Aggregation auf eine Skala von null bis 1 nochmals normiert, wobei der schlechteste Wert jeweils eine null erhält und der beste Wert eine 1 (**Min/Max-Normierung**). Anschließend können die Werte dann mit Hilfe eines Aggregationsverfahrens zu den Leitindikatoren 1. Ordnung verknüpft werden. 
+Um nun im Weiteren für die Leitindikatoren 1. Ordnung letztendlich einen übersichtlichen, standardisierten Wertebereich zu erzeugen, werden die Werte der Leitindikatoren 2. Ordnung noch vor der Aggregation auf eine Skala von null bis 1 nochmals normiert, wobei der schlechteste Wert jeweils eine null erhält und der beste Wert eine 1 (**Min/Max-Normierung**). Anschließend können die Werte dann mit Hilfe einer Aggregationsfunktion zu den Leitindikatoren 1. Ordnung verknüpft werden. 
+
+# Aggregationsfunktionen
+Je nach Zielsetzung eignen sich verschiedene Funktionen zur Erstellung der Leitindikatoren 1. Ordnung:
+* Die **Minimumfunktion** eignet für den Fall zur Anwendung, wenn Gebiete ausgewiesen werden sollen, die hinsichtlich nur eines einzelnen Leitindikators 2. Ordnung auffallen. So wird für jede Raumeinheit derjenige Wert der einbezogenen Leitindikatoren 2. Ordnung als Ausprägung des Leitindikators 1. Ordnung angenommen, welcher im Vergleich zu den anderen Werten der Leitindikatoren 2. Ordnung als am problematischsten erscheint. Durch dieses Verfahren wird somit die für die jeweilige Raumeinheit als am negativsten einzustufenste Ausprägung der betrachteten Leitindikatoren 2. Ordnung angenommen. Diese Vorgehensweise ermöglicht es, auf einen Blick zu erkennen, ob Raumeinheiten in Bezug auf die Dimension eines Leitindikators 2. Ordnung als problematisch einzustufen sind.
 
 
 # Interpetationshinweise
