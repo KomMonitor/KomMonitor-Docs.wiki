@@ -7,7 +7,7 @@ Unterscheiden lassen sich Leitindikatoren 1. und 2. Ordnung.
 Am Beispiel der Leitindikatorik für den Bereich **Demographie** zeigt sich entsprechend die Herleitung des Leitindikators 1. Ordnung **"Demographische Auffälligkeit"**. 
 
 <p align="center">
-<img width="657" alt="Abbildung_Wiki" src="https://user-images.githubusercontent.com/75479116/104196244-d5a6d080-5423-11eb-9ba4-1f0087428f17.PNG">
+<img width="800" alt="Abbildung_Wiki" src="https://user-images.githubusercontent.com/75479116/104927206-6ab84500-59a1-11eb-8ca6-d6ebb64ed5aa.png">
 
 Als Basis fungieren Indikatoren, wie beispielsweise die Geburtenzahl und Sterbefälle. Diese ergeben die natürliche Bevölkerungsentwicklung, welche als Indikator zusammen mit dem Migrationssaldo in den Leindindikator 2. Ordnung "Bevölkerungsentwicklung" eingeht. Aus den weiteren Leindindikatoren 2. Ordnung mit den Titeln "Bevölkerungsfluktuation" sowie "Auffälligkeit der Altersstruktur" kann anschließend mit Hilfe eines Aggregationsverfahrens der Leitindikator "Demographische Auffälligkeit" hergeleitet werden.
 
@@ -22,6 +22,7 @@ Um nun im Weiteren für die Leitindikatoren 1. Ordnung letztendlich einen übers
 Je nach Zielsetzung eignen sich verschiedene Funktionen zur Erstellung der Leitindikatoren 1. Ordnung:
 * Die **Minimumfunktion** eignet für den Fall zur Anwendung, Gebiete auszuweisen, die hinsichtlich nur eines einzelnen Leitindikators 2. Ordnung auffallen. So wird für jede Raumeinheit derjenige Wert der einbezogenen Leitindikatoren 2. Ordnung als Ausprägung des Leitindikators 1. Ordnung angenommen, welcher im Vergleich zu den anderen Werten der Leitindikatoren 2. Ordnung als am problematischsten erscheint. Durch dieses Verfahren wird somit die für die jeweilige Raumeinheit als am negativsten einzustufenste Ausprägung der betrachteten Leitindikatoren 2. Ordnung angenommen. Diese Vorgehensweise ermöglicht es, auf einen Blick zu erkennen, ob Raumeinheiten in Bezug auf die Dimension eines Leitindikators 2. Ordnung als problematisch einzustufen sind.
 * Unter Zurhilfenahme der wohl bekanntesten Aggregationsfunktion, des **arithmetische Mittels**, werden alle Werte der Leitindikatoren 2. Ordnung aufaddiert und durch deren Anzahl geteilt. Im Unterschied zur bereits genannten Minimumfunktion gehen somit alle Werte aus den Leitindikatoren 2. Ordnung in den Indexwert mit ein, der damit schließlich ein Mittel aus allen Werten abbildet. Bei diesem Verfahren werden so, anders als bei der Minimumfunktion, die mittleren Ausprägungen in der Raumeinheit dargestellt, da sich positive und negative Wertausprägungen gegenseitig ausgleichen.
+
 * Das **geometrische Mittel** wird als weitere Mittelwertfunktion ebenfalls durch die Einbeziehung aller Werte der Leitindikatoren 2. Ordnung gebildet. Grundlage hierfür ist jedoch die Verwendung eines multiplikativen Verfahrens. Die Multiplikation sorgt im Gegensatz zur Berechnung des arithmetischen Mittels (Addition) dafür, dass Werte, die gegen null gehen (also sehr negative Ausprägungen aufweisen) den Gesamtwert stärker 
 beeinflussen und nur in geringerem Maße durch positivere Werte anderer Leitindikatoren 2. Ordnung ausgeglichen werden können. Besonders deutlich zeigt sich dieser Sachverhalt, falls ein Leindikator 2. Ordnung gleich null ist. In diesem Fall entspricht das geometrische Mittel zwangsläufig ebenso dem Wert null.
 
