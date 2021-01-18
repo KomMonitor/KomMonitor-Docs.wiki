@@ -34,7 +34,7 @@ beeinflussen und nur in geringerem Maße durch positivere Werte anderer Leitindi
 <img width="400" alt="Abbildung_Wiki" src="https://user-images.githubusercontent.com/75479116/104929770-9c7edb00-59a4-11eb-86c3-35bafbd2e3e6.jpg">
 
 
-# Interpetationshinweise zu den Leitindikatoren 1. Ordnung
+# Interpretationshinweise zu den Leitindikatoren 1. Ordnung
 Die Werte der Leitindikatoren 1. Ordnung resultieren aus einem Ranking von Gebieten innerhalb der Gesamtstadt in Bezug auf Werte der Leitindikatoren 2. Ordnung und können damit absolut gesehen (für sich) nicht inhaltlich interpretiert werden. Sie haben ihre Bedeutung als Rangplatz im Vergleich mit den anderen Gebieten innerhalb der Gesamtstadt. Je näher der Wert gegen null geht, umso auffälliger ist die demographische bzw. soziale Struktur und Entwicklung in einer Raumeinheit. In KomMonitor sollen innerhalb einer Karte immer die 10 Prozent der 
 am problematischsten zu wertenden Gebiete (unterstes Dezil) ausgewiesen werden. 
 
