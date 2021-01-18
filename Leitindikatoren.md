@@ -9,7 +9,7 @@ Am Beispiel der Leitindikatorik für den Bereich **Demographie** zeigt sich ents
 <p align="center">
 <img width="800" alt="Abbildung_Wiki" src="https://user-images.githubusercontent.com/75479116/104927206-6ab84500-59a1-11eb-8ca6-d6ebb64ed5aa.png">
 
-Als Basis fungieren Indikatoren, wie beispielsweise die Geburtenzahl und Sterbefälle. Diese ergeben die natürliche Bevölkerungsentwicklung, welche als Indikator zusammen mit dem Migrationssaldo in den Leindindikator 2. Ordnung "Bevölkerungsentwicklung" eingeht. Aus den weiteren Leindindikatoren 2. Ordnung mit den Titeln "Bevölkerungsfluktuation" sowie "Auffälligkeit der Altersstruktur" kann anschließend mit Hilfe eines Aggregationsverfahrens der Leitindikator "Demographische Auffälligkeit" hergeleitet werden.
+Als Basis fungieren Indikatoren, wie beispielsweise die Geburtenzahl und Sterbefälle. Diese ergeben die natürliche Bevölkerungsentwicklung, welche als Indikator zusammen mit dem Migrationssaldo in den Leitdindikator 2. Ordnung "Bevölkerungsentwicklung" eingeht. Aus den weiteren Leitindikatoren 2. Ordnung mit den Titeln "Bevölkerungsfluktuation" sowie "Auffälligkeit der Altersstruktur" kann anschließend mit Hilfe eines Aggregationsverfahrens der Leitindikator "Demographische Auffälligkeit" hergeleitet werden.
 
 # Aggregationsmethodik - Normierung
 Da die Werte der Leitindikatoren 2. Ordnung über unterschiedliche Variationsbreiten und Einheiten verfügen, ist es erforderlich, diese im Vorfeld der Aggregation zu Leitindikatoren 1. Ordnung zu normieren, was einer Verzerrung zugunsten/zulasten eines bestimmten Indikators entgegenwirkt.
@@ -20,7 +20,7 @@ Um nun im Weiteren für die Leitindikatoren 1. Ordnung letztendlich einen übers
 
 # Aggregationsfunktionen
 Je nach Zielsetzung eignen sich verschiedene Funktionen zur Erstellung der Leitindikatoren 1. Ordnung:
-* Die **Minimumfunktion** eignet für den Fall zur Anwendung, Gebiete auszuweisen, die hinsichtlich nur eines einzelnen Leitindikators 2. Ordnung auffallen. So wird für jede Raumeinheit derjenige Wert der einbezogenen Leitindikatoren 2. Ordnung als Ausprägung des Leitindikators 1. Ordnung angenommen, welcher im Vergleich zu den anderen Werten der Leitindikatoren 2. Ordnung als am problematischsten erscheint. Durch dieses Verfahren wird somit die für die jeweilige Raumeinheit als am negativsten einzustufenste Ausprägung der betrachteten Leitindikatoren 2. Ordnung angenommen. Diese Vorgehensweise ermöglicht es, auf einen Blick zu erkennen, ob Raumeinheiten in Bezug auf die Dimension eines Leitindikators 2. Ordnung als problematisch einzustufen sind.
+* Die **Minimumfunktion** eignet für den Fall zur Anwendung, Gebiete auszuweisen, die hinsichtlich nur eines einzelnen Leitindikators 2. Ordnung auffallen. So wird für jede Raumeinheit derjenige Wert der einbezogenen Leitindikatoren 2. Ordnung als Ausprägung des Leitindikators 1. Ordnung angenommen, welcher im Vergleich zu den anderen Werten der Leitindikatoren 2. Ordnung als am problematischsten erscheint. Durch dieses Verfahren wird somit die für die jeweilige Raumeinheit als am negativsten einzustufende Ausprägung der betrachteten Leitindikatoren 2. Ordnung angenommen. Diese Vorgehensweise ermöglicht es, auf einen Blick zu erkennen, ob Raumeinheiten in Bezug auf die Dimension eines Leitindikators 2. Ordnung als problematisch einzustufen sind.
 * Unter Zurhilfenahme der wohl bekanntesten Aggregationsfunktion, des **arithmetische Mittels**, werden alle Werte der Leitindikatoren 2. Ordnung aufaddiert und durch deren Anzahl geteilt. Im Unterschied zur bereits genannten Minimumfunktion gehen somit alle Werte aus den Leitindikatoren 2. Ordnung in den Indexwert mit ein, der damit schließlich ein Mittel aus allen Werten abbildet. Bei diesem Verfahren werden so, anders als bei der Minimumfunktion, die mittleren Ausprägungen in der Raumeinheit dargestellt, da sich positive und negative Wertausprägungen gegenseitig ausgleichen.
 
 <p align="center">
@@ -29,13 +29,13 @@ Je nach Zielsetzung eignen sich verschiedene Funktionen zur Erstellung der Leiti
 
 
 * Das **geometrische Mittel** wird als weitere Mittelwertfunktion ebenfalls durch die Einbeziehung aller Werte der Leitindikatoren 2. Ordnung gebildet. Grundlage hierfür ist jedoch die Verwendung eines multiplikativen Verfahrens. Die Multiplikation sorgt im Gegensatz zur Berechnung des arithmetischen Mittels (Addition) dafür, dass Werte, die gegen null gehen (also sehr negative Ausprägungen aufweisen) den Gesamtwert stärker 
-beeinflussen und nur in geringerem Maße durch positivere Werte anderer Leitindikatoren 2. Ordnung ausgeglichen werden können. Besonders deutlich zeigt sich dieser Sachverhalt, falls ein Leindikator 2. Ordnung gleich null ist. In diesem Fall entspricht das geometrische Mittel zwangsläufig ebenso dem Wert null.
+beeinflussen und nur im geringeren Maße durch positivere Werte anderer Leitindikatoren 2. Ordnung ausgeglichen werden können. Besonders deutlich zeigt sich dieser Sachverhalt, falls ein Leindikator 2. Ordnung gleich null ist. In diesem Fall entspricht das geometrische Mittel zwangsläufig ebenso dem Wert null.
 <p align="center">
 <img width="400" alt="Abbildung_Wiki" src="https://user-images.githubusercontent.com/75479116/104929770-9c7edb00-59a4-11eb-86c3-35bafbd2e3e6.jpg">
 
 
 # Interpretationshinweise zu den Leitindikatoren 1. Ordnung
-Die Werte der Leitindikatoren 1. Ordnung resultieren aus einem Ranking von Gebieten innerhalb der Gesamtstadt in Bezug auf Werte der Leitindikatoren 2. Ordnung und können damit absolut gesehen (für sich) nicht inhaltlich interpretiert werden. Sie haben ihre Bedeutung als Rangplatz im Vergleich mit den anderen Gebieten innerhalb der Gesamtstadt. Je näher der Wert gegen null geht, umso auffälliger ist die demographische bzw. soziale Struktur und Entwicklung in einer Raumeinheit. In KomMonitor sollen innerhalb einer Karte immer die 10 Prozent der 
+Die Werte der Leitindikatoren 1. Ordnung resultieren aus einem Ranking von Gebieten innerhalb der Gesamtstadt in Bezug auf Werte der Leitindikatoren 2. Ordnung und können damit absolut gesehen (für sich) nicht inhaltlich interpretiert werden. Sie haben ihre Bedeutung als Rangplatz im Vergleich mit den anderen Gebieten innerhalb der Gesamtstadt. Je näher der Wert gegen null geht, umso auffälliger ist beispielsweise die demographische bzw. soziale Struktur und Entwicklung in einer Raumeinheit. In KomMonitor sollen innerhalb einer Karte immer die 10 Prozent der 
 am problematischsten zu wertenden Gebiete (unterstes Dezil) ausgewiesen werden. 
 
 
