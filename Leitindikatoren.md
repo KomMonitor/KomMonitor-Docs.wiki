@@ -25,7 +25,10 @@ Je nach Zielsetzung eignen sich verschiedene Funktionen zur Erstellung der Leiti
 * Das **geometrische Mittel** wird als weitere Mittelwertfunktion ebenfalls durch die Einbeziehung aller Werte der Leitindikatoren 2. Ordnung gebildet. Grundlage hierfür ist jedoch die Verwendung eines multiplikativen Verfahrens. Die Multiplikation sorgt im Gegensatz zur Berechnung des arithmetischen Mittels (Addition) dafür, dass Werte, die gegen null gehen (also sehr negative Ausprägungen aufweisen) den Gesamtwert stärker 
 beeinflussen und nur in geringerem Maße durch positivere Werte anderer Leitindikatoren 2. Ordnung ausgeglichen werden können. Besonders deutlich zeigt sich dieser Sachverhalt, falls ein Leindikator 2. Ordnung gleich null ist. In diesem Fall entspricht das geometrische Mittel zwangsläufig ebenso dem Wert null.
 
-# Interpetationshinweise
+# Interpetationshinweise zu den Leitindikatoren 1. Ordnung
+Die Werte der Leitindikatoren 1. Ordnung resultieren aus einem Ranking von Gebieten innerhalb der Gesamtstadt in Bezug auf Werte der Leitindikatoren 2. Ordnung und können damit absolut gesehen (für sich) nicht inhaltlich interpretiert werden. Sie haben ihre Bedeutung als Rangplatz im Vergleich mit den anderen Gebieten innerhalb der Gesamtstadt. Je näher der Wert gegen null geht, umso auffälliger ist die demographische bzw. soziale Struktur und Entwicklung in einer Raumeinheit. In KomMonitor sollen innerhalb einer Karte immer die 10 Prozent der 
+am problematischsten zu wertenden Gebiete (unterstes Dezil) ausgewiesen werden. 
+
 
 # Links
 * [Indikatorenframework](../wiki/Indikatorik)
