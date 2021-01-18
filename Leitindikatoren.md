@@ -4,15 +4,15 @@ Entsprechend der inhaltlichen Schwerpunktsetzung einzelner Themenbereiche des Ko
 Unterscheiden lassen sich Leitindikatoren 1. und 2. Ordnung.
 **Leitindikatoren 1. Ordnung** dienen dazu, multiple Problemlagen innerhalb des Stadtgebietes kartographisch zu visualisieren. Bei den Leitindikatoren 1. Ordnung handelt es sich um die **Aggregation**, also die rechnerische Zusammenfassung einer Reihe von **Indikatoren 2. Ordnung**, die sich wiederum aus den eigenständigen Indikatoren berechnen.
 
+Am Beispiel der Leitindikatorik für den Bereich **Demographie** zeigt sich entsprechend die Herleitung des Leitindikators 1. Ordnung **"Demographische Auffälligkeit"**. 
+
 <p align="center">
 <img width="657" alt="Abbildung_Wiki" src="https://user-images.githubusercontent.com/75479116/104196244-d5a6d080-5423-11eb-9ba4-1f0087428f17.PNG">
 
-# Indizes
-
-
+Als Basis fungieren Indikatoren, wie beispielsweise die Geburtenzahl und Sterbefälle. Diese ergeben die natürliche Bevölkerungsentwicklung, welche als Indikator zusammen mit dem Migrationssaldo in den Leindindikator 2. Ordnung "Bevölkerungsentwicklung" eingeht. Aus den weiteren Leindindikatoren 2. Ordnung mit den Titeln "Bevölkerungsfluktuation" sowie "Auffälligkeit der Altersstruktur" kann anschließend mit Hilfe eines Aggregationsverfahrens der Leitindikator "Demographische Auffälligkeit" hergeleitet werden.
 
 # Aggregationsmethodik - Normierung
-Da die Werte der Indikatoren 2. Ordnung über unterschiedliche Variationsbreiten und Einheiten verfügen, ist es erforderlich, diese im Vorfeld der Aggregation zu Leitindikatoren 1. Ordnung zu normieren, was einer Verzerrung zugunsten/zulasten eines bestimmten Indikators entgegenwirkt.
+Da die Werte der Leitindikatoren 2. Ordnung über unterschiedliche Variationsbreiten und Einheiten verfügen, ist es erforderlich, diese im Vorfeld der Aggregation zu Leitindikatoren 1. Ordnung zu normieren, was einer Verzerrung zugunsten/zulasten eines bestimmten Indikators entgegenwirkt.
 
 Eine **Normierung** in Form einer einheitlichen Variationsweite der Leitindikatoren 2. Ordnung wird durch die Vergabe von Rangplätzen erreicht. Hierbei werden die Wertausprägungen aller Raumeinheiten für jeden Leitindikator 2. Ordnung in eine **Rangfolge** gebracht. Die Raumeinheit mit der inhaltlich am schlechtesten zu wertenden Ausprägung erhält dabei den Rang 1, wohingegen die Raumeinheit mit der besten Wertausprägung den höchsten Rang (n = Anzahl der Raumeinheiten) erhält. Damit sind die Variationsweiten für alle Leitindikatoren 2. Ordnung gleich. 
 
