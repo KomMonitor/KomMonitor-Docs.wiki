@@ -7,7 +7,7 @@ Unterscheiden lassen sich Leitindikatoren 1. und 2. Ordnung.
 Am Beispiel der Leitindikatorik für den Bereich **Demographie** zeigt sich entsprechend die Herleitung des Leitindikators 1. Ordnung **"Demographische Auffälligkeit"**. 
 
 <p align="center">
-<img width="800" alt="Abbildung_Wiki" src="https://user-images.githubusercontent.com/75479116/104927206-6ab84500-59a1-11eb-8ca6-d6ebb64ed5aa.png">
+<img width="800" alt="Abbildung_Wiki" src="https://user-images.githubusercontent.com/75479116/105069191-e689be80-5a81-11eb-8776-b1f3d89d7e53.jpg">
 
 Als Basis fungieren Indikatoren, wie beispielsweise die Geburtenzahl und Sterbefälle. Diese ergeben die natürliche Bevölkerungsentwicklung, welche als Indikator zusammen mit dem Migrationssaldo in den Leitdindikator 2. Ordnung "Bevölkerungsentwicklung" eingeht. Aus den weiteren Leitindikatoren 2. Ordnung mit den Titeln "Bevölkerungsfluktuation" sowie "Auffälligkeit der Altersstruktur" kann anschließend mit Hilfe eines Aggregationsverfahrens der Leitindikator "Demographische Auffälligkeit" hergeleitet werden.
 
