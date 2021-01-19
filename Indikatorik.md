@@ -4,13 +4,24 @@ Für die Beobachtung des Zustandes sowie raum-zeitlicher Veränderungen themenfe
 
 * **Sachinformationen** in Form von statistischen Basisdaten und Geobasisdaten bilden die Basis.
 * Diese werden auf die nächsthöhere Ebene der Bewertung zu **Indikatoren** überführt, indem Bewertungsmaßstäbe auf diese Sachinformationen angewendet werden. Dies erfolgt bspw. durch Klassifizierungen oder das Bilden von Verhältniszahlen, Indizes etc. Dabei gilt: Je kleinteiliger, inhatlich detaillierter und zeitlich umfangreicher die Sachinformationen vorliegen, desto mehr Möglichkeiten ergeben sich bei der Bildung von _Indikatoren_ und desto zielgenauere und belastbarere Aussagen ermöglichen diese.
-* Durch die inhaltliche Ausrichtung auf fachspezifische oder fachübergreifende Fragestellungen und Herausforderungen können aus den als eigenständige _Indikatoren_ oder _Subindikatoren_ vorliegenden Datensätze themenfeldspezifische bzw. themenfeldübergreifende **Leitindikatoren** entwickelt werden. Diese bilden latente Phänomene ab, die nicht direkt gemessen werden können und stehen damit für komplexe Sachverhalte, die durch die Verknüpfung mehrerer _Basisdaten_ oder _Indikatoren_ konstruiert werden können.
+
+###  Status-, Dynamik- und Trendindikatoren
+
+Die so gebildeten Indikatoren lassen sich anhand ihrer Eigenschaften in drei verschiedene Indikatortypen einteilen.
+* **Statusindikatoren** beziehen sich dabei auf einen bestimmten Zeitpunkt.
+* **Dynamikindikatoren** bilden die Wertentwicklung für ein bestimmtes Zeitintervall ab.
+
+Beide Indikatortypen können entweder in absoluten oder in relativen Werten vorliegen (Vgl. Abb.1).
+* Als dritte Möglichkeit bestehen die **Trendindikatoren**. Diese beziehen sich zwar auf Zeitintervalle, geben jedoch im Gegensatz zu den Dynamikindikatoren den **Trend** (in Form einer durchschnittlichen Entwicklung über einen Zeitabschnitt) und den Grad der **Kontinuität** der Wertentwicklung (als Koeffizient) an.
+
+### Leitindikatoren
+
+* Durch die inhaltliche Ausrichtung auf fachspezifische oder fachübergreifende Fragestellungen und Herausforderungen können aus den als eigenständige _Indikatoren_ oder _Subindikatoren/Basisindikatoren_ vorliegenden Datensätze themenfeldspezifische bzw. themenfeldübergreifende **Leitindikatoren** entwickelt werden. Diese bilden latente Phänomene ab, die nicht direkt gemessen werden können und stehen damit für komplexe Sachverhalte, die durch die Verknüpfung mehrerer _Basisdaten_ oder _Indikatoren_ konstruiert werden können.
 
 <p align="center">
-<img src="Images/Indikatorenframework_einfach.png" alt="Indikatorenframework" width="550">
+<img src="https://user-images.githubusercontent.com/75479116/105041263-0eb5f500-5a63-11eb-9a14-a1f6731fcf4f.png" alt="Indikatorenframework" width="550">
 </p>
 
-Das in KomMonitor implementierte Indikatorenframework ermöglicht es, auf jeder Hierarchieebene des Indikatorensystems sowohl den Status als auch die Dynamik anhand zeitlicher Veränderungen zu betrachten. Während für den Status Basis-, Sub- oder Leitindikatoren zu einem bestimmten Zeitpunkt abgebildet werden, zeigen sich Dynamiken durch Veränderungen von Sachverhalten innerhalb eines definierten Zeitraumes, aus denen bspw. Entwicklungstrends ersichtlich werden.
 
 ***
 
