@@ -20,7 +20,7 @@ Beide Indikatortypen können entweder in absoluten oder in relativen Werten vorl
 </p>
 
 <p align="center">
-Abb.1 Indikatorentypen
+Abb.1: Indikatorentypen
 </p>
 
 
@@ -33,7 +33,7 @@ Abb.1 Indikatorentypen
 </p>
 
 <p align="center">
-Abb.2 Indikatorenframework
+Abb.2: Indikatorenframework
 </p>
 
 
