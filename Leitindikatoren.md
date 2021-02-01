@@ -9,7 +9,11 @@ Am Beispiel der Leitindikatorik für den Bereich **Demographie** zeigt sich ents
 <p align="center">
 <img width="800" alt="Abbildung_Wiki" src="https://user-images.githubusercontent.com/75479116/105069191-e689be80-5a81-11eb-8776-b1f3d89d7e53.jpg">
 
-Als Basis fungieren Indikatoren, wie beispielsweise die Geburtenzahl und Sterbefälle. Diese ergeben die natürliche Bevölkerungsentwicklung, welche als Indikator zusammen mit dem Migrationssaldo in den Leitdindikator 2. Ordnung "Bevölkerungsentwicklung" eingeht. Aus den weiteren Leitindikatoren 2. Ordnung mit den Titeln "Bevölkerungsfluktuation" sowie "Auffälligkeit der Altersstruktur" kann anschließend mit Hilfe eines Aggregationsverfahrens der Leitindikator "Demographische Auffälligkeit" hergeleitet werden.
+<p align="center">
+Abb.1: Leitindikatorik für den Bereich Demographie
+</p>
+
+Als Basis fungieren Indikatoren, wie beispielsweise die Geburtenzahl und Sterbefälle. Diese ergeben die natürliche Bevölkerungsentwicklung, welche als Indikator zusammen mit dem Wanderungssaldo in den Leitdindikator 2. Ordnung "Bevölkerungsentwicklung" eingeht. Aus den weiteren Leitindikatoren 2. Ordnung mit den Titeln "Bevölkerungsfluktuation" sowie "Auffälligkeit der Altersstruktur" kann anschließend mit Hilfe eines Aggregationsverfahrens der Leitindikator "Demographische Auffälligkeit" hergeleitet werden.
 
 # Aggregationsmethodik - Normierung
 Da die Werte der Leitindikatoren 2. Ordnung über unterschiedliche Variationsbreiten und Einheiten verfügen, ist es erforderlich, diese im Vorfeld der Aggregation zu Leitindikatoren 1. Ordnung zu normieren, was einer Verzerrung zugunsten/zulasten eines bestimmten Indikators entgegenwirkt.
