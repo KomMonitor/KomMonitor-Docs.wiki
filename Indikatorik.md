@@ -24,7 +24,7 @@ Beide Indikatortypen können entweder in absoluten oder in relativen Werten vorl
 * Als dritte Möglichkeit bestehen die **Trend-Indikatoren**. Diese beziehen sich zwar auf Zeitintervalle, geben jedoch im Gegensatz zu den Dynamik-Indikatoren den **Trend** (in Form einer durchschnittlichen Entwicklung über einen Zeitabschnitt) und den Grad der **Kontinuität** der Wertentwicklung (als Koeffizient) an.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/75479116/105052213-e97bb380-5a6f-11eb-813f-ac2affb8935e.jpg" alt="Indikatorenframework" width="650">
+<img src="https://user-images.githubusercontent.com/75479116/106441564-7d8b4900-647a-11eb-9944-c0c08fa7c4df.png" alt="Indikatorenframework" width="650">
 </p>
 
 <p align="center">
