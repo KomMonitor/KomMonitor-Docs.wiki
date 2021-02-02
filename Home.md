@@ -8,7 +8,7 @@ Dieses Wiki ist dient der Dokumentation für Entwickler, die mit dem KomMonitor-
 
 |  Über das Portal  |  Projekt & Community | Indikatorik  |  Setup Guide    |  Technische Dokumentation   |
 | :-------------:|:-----------: | :-------------: | :------------------: | :-------------: |
-|![KM_Logo1](https://user-images.githubusercontent.com/57705514/98654837-18bec780-233f-11eb-950f-01f432ad7053.png)|<p> <img src="Images/projektcommunity.png"  width="99"> </p>| ![Indikatorik](Images/Indikatoren.png) | <p> <img src="Images/Setupguide.png"  width="99"> </p>| <p> <img src="Images/dokumentation.png"  width="99"> </p>| 
+|![KM_Logo1](https://user-images.githubusercontent.com/57705514/98654837-18bec780-233f-11eb-950f-01f432ad7053.png)|<p> <img src="Images/Projektcommunity.png"  width="99"> </p>| ![Indikatorik](Images/Indikatoren.png) | <p> <img src="Images/Setupguide.png"  width="99"> </p>| <p> <img src="Images/dokumentation.png"  width="99"> </p>| 
 |  [Über das Portal](../wiki/KomMonitor-Übersicht)  | [Projekt & Community](../wiki/Projekt-&-Community-Übersicht)   |  [Indikatorik](../wiki/Indikatorik) | [Setup Guide](../wiki/Setup-Guide)  | [Technische Dokumentation](../wiki/Technische-Dokumentation) |
 |  Allgemeine Informationen über das Portal, die Funktionen und Zielsetzungen  |   Informationen über das Projekt, die Community und den Förderhintergrund   | Erläuterung des Indikatorensystems, der Methodik zur Herleitung von Leitindikatoren und zur Berechnung von Indikatoren | Eine Step-by-Step Anleitung zur Implementierung von KomMonitor |   Detaillierte technische Dokumentation von KomMonitor   |
 
