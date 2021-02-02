@@ -4,12 +4,12 @@
 
 ## Indikatoren subtrahieren
 
-<p align="justify">Als Beispiel wird die **Natürliche Bevölkerungsentwicklung** aus dem Themenfeld _Demografie_ berechnet:</p>
+<p align="justify">Als Beispiel wird die <b>Natürliche Bevölkerungsentwicklung</b> aus dem Themenfeld _Demografie_ berechnet:</p>
 
 ```Markdown
 Natürliche Bevölkerungsentwicklung = Geburtenzahl - Sterbefälle
 ```
 
-<p align="justify">Um die Berechnung per Skript durchführen zu lassen, muss zunächst ein <a href="https://github.com/KomMonitor/KomMonitor-Docs/wiki/Adminoberfl%C3%A4che---Verwaltung-von-Indikatoren#anlegen-eines-neuen-indikators">neuer Indikator angelegt </a> werden, der als **Zielindikator** für das Berechnungsergebnis verwendet werden kann. Zur Subtraktion sowie weitere Rechenoperationen kann auf Vorlagen[verlinken] zurückgegriffen werden.
+<p align="justify">Um die Berechnung per Skript durchführen zu lassen, muss zunächst ein <a href="https://github.com/KomMonitor/KomMonitor-Docs/wiki/Adminoberfl%C3%A4che---Verwaltung-von-Indikatoren#anlegen-eines-neuen-indikators">neuer Indikator angelegt </a> werden, der als <b>Zielindikator</b> für das Berechnungsergebnis verwendet werden kann. Zur Subtraktion sowie weitere Rechenoperationen kann auf Vorlagen[verlinken] zurückgegriffen werden.
 
 ## Indikatoren aus Georessourcen ableiten
