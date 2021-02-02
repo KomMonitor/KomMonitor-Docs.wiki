@@ -1,9 +1,9 @@
 
-Die Geodatenverwaltung der Raumeinheiten stellt eine Übersicht der im Portal hinterlegten Raumeinheiten dar und bietet Möglichkeiten, diese zu editieren sowie neue Raumeinheiten anzulegen oder Bestehende zu löschen. Die untenstehende Abbildung zeigt die Portaloberfläche zur Verwaltung von Raumeinheiten.
+<p align="justify">Die Geodatenverwaltung der Raumeinheiten stellt eine Übersicht der im Portal hinterlegten Raumeinheiten dar und bietet Möglichkeiten, diese zu editieren sowie neue Raumeinheiten anzulegen oder Bestehende zu löschen. Die untenstehende Abbildung zeigt die Portaloberfläche zur Verwaltung von Raumeinheiten.
 
 ## Raumeinheiten Metadaten
 
-Die in KomMonitor verwendeten Raumeinheiten verfügen zur genauen Zuordnung wie die Indikatoren auch über Metadaten. Die folgende Übersicht bietet eine Erläuterung aller Felder zu den Metadaten einer Raumeinheit. Die mit einem Sternchen (*) markierten Felder sind Pflichtangaben, die zur erfolgreichen Einspielung einer Raumeinheit in das System zwingend notwendig sind.
+<p align="justify">Die in KomMonitor verwendeten Raumeinheiten verfügen zur genauen Zuordnung wie die Indikatoren auch über Metadaten. Die folgende Übersicht bietet eine Erläuterung aller Felder zu den Metadaten einer Raumeinheit. Die mit einem Sternchen (*) markierten Felder sind Pflichtangaben, die zur erfolgreichen Einspielung einer Raumeinheit in das System zwingend notwendig sind.
 
 - Name der Raumeinheit:*
   - Eindeutiger Name der Raumeinheit
@@ -27,11 +27,11 @@ Die in KomMonitor verwendeten Raumeinheiten verfügen zur genauen Zuordnung wie 
   - Optionale Angaben zu Literatur
 - Bemerkung
 
-Metadaten können in KomMonitor zudem exportiert und importiert werden. Näheres finden Sie unter: [Metadaten exportieren und importieren](../wiki/Metadaten-exportieren-und-Importieren)
+<p align="justify">Metadaten können in KomMonitor zudem exportiert und importiert werden. Näheres finden Sie unter: [Metadaten exportieren und importieren](../wiki/Metadaten-exportieren-und-Importieren)
 
 ## Anlegen einer neuen Raumeinheit
 
-Neue Raumeinheiten können mithilfe des Buttons ![Buttonerstellen](https://user-images.githubusercontent.com/57705514/98667429-abb32e00-234e-11eb-849c-9f002fb8f19a.png) im System angelegt werden. Ein Klick auf diesen Button führt den Nutzer zu einer Oberfläche, in der zunächst die Metadaten der Raumeinheit angegeben werden müssen. Sind alle Metadaten eingetragen kann nun das Mapping angelegt werden. Dort müssen Angaben über den räumlichen Datensatz, aus dem die Features importiert werden, gemacht werden. Die folgende Übersicht bietet eine Erläuterung aller Felder zum Mapping einer Raumeinheit. Die mit einem Sternchen (*) markierten Felder sind Pflichtangaben, die zur erfolgreichen Einspielung einer Raumeinheit in das System zwingend notwendig sind.
+<p align="justify">Neue Raumeinheiten können mithilfe des Buttons ![Buttonerstellen](https://user-images.githubusercontent.com/57705514/98667429-abb32e00-234e-11eb-849c-9f002fb8f19a.png) im System angelegt werden. Ein Klick auf diesen Button führt den Nutzer zu einer Oberfläche, in der zunächst die Metadaten der Raumeinheit angegeben werden müssen. Sind alle Metadaten eingetragen kann nun das Mapping angelegt werden. Dort müssen Angaben über den räumlichen Datensatz, aus dem die Features importiert werden, gemacht werden. Die folgende Übersicht bietet eine Erläuterung aller Felder zum Mapping einer Raumeinheit. Die mit einem Sternchen (*) markierten Felder sind Pflichtangaben, die zur erfolgreichen Einspielung einer Raumeinheit in das System zwingend notwendig sind.
 
 - Geodaten-Quellformat*:
   - Mithilfe des Dropdown-Menüs können unterschiedliche Quellformate ausgewählt werden, aus denen das System die Attribute zur Einspielung der Raumeinheit ausliest. Folgende Formate werden unterstützt:
@@ -74,13 +74,13 @@ Neue Raumeinheiten können mithilfe des Buttons ![Buttonerstellen](https://user-
 - Lebenszeit-Ende Attributname:
   - Eintrag nur, falls die räumlichen Features über ein Attribut für den Lebenszeitraum (Ende) verfügen.
 
-Die angegebenen Informationen zum Mapping einer Raumeinheit können zudem sowohl exportiert als auch impoertiert werden. Näheres dazu finden sie unter: [Mapping Export & Import](../wiki/Mapping-Export-&-Import).
+<p align="justify">Die angegebenen Informationen zum Mapping einer Raumeinheit können zudem sowohl exportiert als auch impoertiert werden. Näheres dazu finden sie unter: [Mapping Export & Import](../wiki/Mapping-Export-&-Import).
 
 ## Raumeinheiten: Features Fortführen
 
-Raumeinheiten können über einen bestimmten Gültigkeitszeitraum verfügen. Verändert sich eine Raumeinheit beziehungsweise muss diese ergänzt werden, so kann dies mithilfe der Funktion ‚Features fortführen‘ (![Feature_fortführen](https://user-images.githubusercontent.com/57705514/98670079-714b9000-2352-11eb-84e9-052b5f3242cf.png)) in KomMonitor übertragen werden. Der Nutzer erhält in dieser Funktion zunächst eine Übersicht der Features der ausgewählten Raumeinheit. Im nächsten Schritt erfolgt das Mapping, bei dem Angaben über den aktualisierten räumlichen Datensatz, aus dem die Features importiert werden, gemacht werden. Die Gültigkeitszeiträume, die in diesem Schritt angelegt werden, bestimmen ab wann die neue aktualisierte Version der Raumeinheit in KomMonitor angezeigt wird.
+<p align="justify">Raumeinheiten können über einen bestimmten Gültigkeitszeitraum verfügen. Verändert sich eine Raumeinheit beziehungsweise muss diese ergänzt werden, so kann dies mithilfe der Funktion ‚Features fortführen‘ (![Feature_fortführen](https://user-images.githubusercontent.com/57705514/98670079-714b9000-2352-11eb-84e9-052b5f3242cf.png)) in KomMonitor übertragen werden. Der Nutzer erhält in dieser Funktion zunächst eine Übersicht der Features der ausgewählten Raumeinheit. Im nächsten Schritt erfolgt das Mapping, bei dem Angaben über den aktualisierten räumlichen Datensatz, aus dem die Features importiert werden, gemacht werden. Die Gültigkeitszeiträume, die in diesem Schritt angelegt werden, bestimmen ab wann die neue aktualisierte Version der Raumeinheit in KomMonitor angezeigt wird.
 
 ## Löschen einer Raumeinheit
 
-Soll eine Raumeinheit gelöscht werden, so muss diese zunächst durch einen Klick auf das Selektionsfenster ausgewählt werden. Anschließend kann diese per Klick auf den Button
-![Löschen](https://user-images.githubusercontent.com/57705514/98670184-9d671100-2352-11eb-9e6a-a37276c1807c.png) gelöscht werden. Die Auswahl muss anschließend durch einen weiteren Klick bestätigt werden, sodass die Raumeinheit unwiderruflich gelöscht wird. Dabei werden auch sämtliche Indikatoren-Datensätze der angezeigten Raumeinheiten dauerhaft aus dem System entfernt.
+<p align="justify">Soll eine Raumeinheit gelöscht werden, so muss diese zunächst durch einen Klick auf das Selektionsfenster ausgewählt werden. Anschließend kann diese per Klick auf den Button
+![Löschen](https://user-images.githubusercontent.com/57705514/98670184-9d671100-2352-11eb-9e6a-a37276c1807c.png) gelöscht werden. Die Auswahl muss anschließend durch einen weiteren Klick bestätigt werden, sodass die Raumeinheit unwiderruflich gelöscht wird. Dabei werden auch sämtliche Indikatoren-Datensätze der angezeigten Raumeinheiten dauerhaft aus dem System entfernt.</p>

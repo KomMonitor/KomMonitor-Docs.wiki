@@ -1,8 +1,10 @@
-Daten, die in KomMonitor nicht in Form von Indikatoren dargestellt werden, sind in KomMonitor als Georessourcen zusammengefasst. Hierzu zählen Punktdaten wie Schulstandorte oder ÖPNV-Haltestellen, Liniendaten wie beispielsweise Radwege oder Buslinien sowie Flächendaten wie zum Beispiel Naturschutzgebiete oder Flächennutzungspläne. Die Geodatenverwaltung der Georessourcen stellt eine Übersicht der im Portal hinterlegten Georessourcen dar und bietet Möglichkeiten, diese zu editieren sowie neue Georessourcen anzulegen oder Bestehende zu löschen. Bestehende Georessourcen können zudem fortgeführt werden, falls für einen Zeitabschnitt neue Werte vorliegen.
+<p align="justify">Daten, die in KomMonitor nicht in Form von Indikatoren dargestellt werden, sind in KomMonitor als Georessourcen zusammengefasst. Hierzu zählen Punktdaten wie Schulstandorte oder ÖPNV-Haltestellen, Liniendaten wie beispielsweise Radwege oder Buslinien sowie Flächendaten wie zum Beispiel Naturschutzgebiete oder Flächennutzungspläne. Die Geodatenverwaltung der Georessourcen stellt eine Übersicht der im Portal hinterlegten Georessourcen dar und bietet Möglichkeiten, diese zu editieren sowie neue Georessourcen anzulegen oder Bestehende zu löschen. Bestehende Georessourcen können zudem fortgeführt werden, falls für einen Zeitabschnitt neue Werte vorliegen.
+
 
 ## Georessourcen: Metadaten
 
-Georessourcen verfügen zwecks transparenter Dokumentation sowie zur einwandfreien technischen Zuordnung sowie zur späteren automatischen Prozessierung über ebenfalls über Metadaten. Die folgende Übersicht bietet eine Erläuterung aller Felder zu den Metadaten einer Georessource. Die mit einem Sternchen (*) markierten Felder sind Pflichtangaben, die zur erfolgreichen Einspielung einer Georessource in das System zwingend notwendig sind.
+<p align="justify">Georessourcen verfügen zwecks transparenter Dokumentation sowie zur einwandfreien technischen Zuordnung sowie zur späteren automatischen Prozessierung über ebenfalls über Metadaten. Die folgende Übersicht bietet eine Erläuterung aller Felder zu den Metadaten einer Georessource. Die mit einem Sternchen (*) markierten Felder sind Pflichtangaben, die zur erfolgreichen Einspielung einer Georessource in das System zwingend notwendig sind.
+
 
 - Name der Georessource*:
   - Eindeutiger Name der Raumeinheit
@@ -35,11 +37,13 @@ Georessourcen verfügen zwecks transparenter Dokumentation sowie zur einwandfrei
 - Bemerkung
   - Optionale Bemerkung
 
-Metadaten können in KomMonitor zudem exportiert und importiert werden. Näheres finden Sie unter: [Metadaten exportieren und importieren](../wiki/Metadaten-exportieren-und-Importieren)
+<p align="justify">Metadaten können in KomMonitor zudem exportiert und importiert werden. Näheres finden Sie unter: [Metadaten exportieren und importieren](../wiki/Metadaten-exportieren-und-Importieren)
+</p>
 
 ## Anlegen einer neuen Georessource
 
-Neue Georessourcen können mithilfe des Buttons ![Buttonerstellen](https://user-images.githubusercontent.com/57705514/98667429-abb32e00-234e-11eb-849c-9f002fb8f19a.png) im System angelegt werden. Ein Klick auf diesen Button führt den Nutzer zu einer Oberfläche, in der zunächst die Metadaten der Indikatoren angegeben werden müssen. Sind alle Metadaten eingetragen, so kann im nächsten Fenster die Themenhierarchie der Georessource bestimmt werden. Georessourcen sind, wie Indikatoren in KomMonitor in einem hierarchischen Themenbaum untergleidert. Bei der Themenauswahl muss mindestens das Hauptthema gewählt werden. Vorhandene Unterthemen erscheinen nach Auswahl eines Hauptthemas. Insgesamt sind bis zu vier Themen-Ebenen erlaubt. Das Aufklappen der darunterliegenden Box ermöglicht die Verwaltung des Themenkatalogs, sodass gegebenenfalls neue Themen oder Unterthemen angelegt werden können. Sind alle Metadaten eingetragen und Themen ausgewählt, so kann nun das Mapping angelegt werden. Die folgende Übersicht bietet eine Erläuterung aller Felder zum Mapping einer Georessource. Die mit einem Sternchen (*) markierten Felder sind Pflichtangaben, die zur erfolgreichen Einspielung einer Georessource in das System zwingend notwendig sind.
+<p align="justify">Neue Georessourcen können mithilfe des Buttons ![Buttonerstellen](https://user-images.githubusercontent.com/57705514/98667429-abb32e00-234e-11eb-849c-9f002fb8f19a.png) im System angelegt werden. Ein Klick auf diesen Button führt den Nutzer zu einer Oberfläche, in der zunächst die Metadaten der Indikatoren angegeben werden müssen. Sind alle Metadaten eingetragen, so kann im nächsten Fenster die Themenhierarchie der Georessource bestimmt werden. Georessourcen sind, wie Indikatoren in KomMonitor in einem hierarchischen Themenbaum untergleidert. Bei der Themenauswahl muss mindestens das Hauptthema gewählt werden. Vorhandene Unterthemen erscheinen nach Auswahl eines Hauptthemas. Insgesamt sind bis zu vier Themen-Ebenen erlaubt. Das Aufklappen der darunterliegenden Box ermöglicht die Verwaltung des Themenkatalogs, sodass gegebenenfalls neue Themen oder Unterthemen angelegt werden können. Sind alle Metadaten eingetragen und Themen ausgewählt, so kann nun das Mapping angelegt werden. Die folgende Übersicht bietet eine Erläuterung aller Felder zum Mapping einer Georessource. Die mit einem Sternchen (*) markierten Felder sind Pflichtangaben, die zur erfolgreichen Einspielung einer Georessource in das System zwingend notwendig sind.
+</p>
 
 - Geodaten-Quellformat*:
   - Mithilfe des Dropdown-Menüs können unterschiedliche Quellformate ausgewählt werden, aus denen das System die Attribute zur Einspielung der Raumeinheit ausliest. Folgende Formate werden unterstützt:
@@ -82,12 +86,14 @@ Neue Georessourcen können mithilfe des Buttons ![Buttonerstellen](https://user-
 - Lebenszeit-Ende Attributname:
   - Eintrag nur, falls die räumlichen Features über ein Attribut für den Lebenszeitraum (Ende) verfügen.
 
-Die angegebenen Informationen zum Mapping einer Georessource können zudem sowohl exportiert als auch impoertiert werden. Näheres dazu finden sie unter: [Mapping Export & Import](../wiki/Mapping-Export-&-Import).
+<p align="justify">Die angegebenen Informationen zum Mapping einer Georessource können zudem sowohl exportiert als auch impoertiert werden. Näheres dazu finden sie unter: [Mapping Export & Import](../wiki/Mapping-Export-&-Import).
+</p>
 
 ## Georessourcen: Features Fortführen:
 
-Georessourcen können über einen bestimmten Gültigkeitszeitraum verfügen. Gibt es Veränderungen im räumlichen Datensatz, beispielsweise wenn neue Standorte hinzugekommen sind, so kann dies mithilfe der Funktion ‚Features fortführen‘ (![Feature_fortführen](https://user-images.githubusercontent.com/57705514/98670079-714b9000-2352-11eb-84e9-052b5f3242cf.png)) in KomMonitor übertragen werden. Der Nutzer erhält in dieser Funktion zunächst eine Übersicht der Features der ausgewählten Georessource. Im nächsten Schritt erfolgt das Mapping, bei dem Angaben über den aktualisierten räumlichen Datensatz, aus dem die Features importiert werden, gemacht werden. Die Gültigkeitszeiträume, die in diesem Schritt angelegt werden, bestimmen ab wann die neue aktualisierte Version der Georessource in KomMonitor angezeigt wird. So wird ermöglicht, zeitliche Veränderungen von Punkt-, Linien-, und Flächendaten darzustellen und zu monitoren.
+<p align="justify">Georessourcen können über einen bestimmten Gültigkeitszeitraum verfügen. Gibt es Veränderungen im räumlichen Datensatz, beispielsweise wenn neue Standorte hinzugekommen sind, so kann dies mithilfe der Funktion ‚Features fortführen‘ (![Feature_fortführen](https://user-images.githubusercontent.com/57705514/98670079-714b9000-2352-11eb-84e9-052b5f3242cf.png)) in KomMonitor übertragen werden. Der Nutzer erhält in dieser Funktion zunächst eine Übersicht der Features der ausgewählten Georessource. Im nächsten Schritt erfolgt das Mapping, bei dem Angaben über den aktualisierten räumlichen Datensatz, aus dem die Features importiert werden, gemacht werden. Die Gültigkeitszeiträume, die in diesem Schritt angelegt werden, bestimmen ab wann die neue aktualisierte Version der Georessource in KomMonitor angezeigt wird. So wird ermöglicht, zeitliche Veränderungen von Punkt-, Linien-, und Flächendaten darzustellen und zu monitoren.
+</p>
 
 ## Löschen einer Georessource
 
-Soll eine Georessource gelöscht werden, so muss diese zunächst durch einen Klick auf das Selektionsfenster ausgewählt werden. Anschließend kann diese per Klick auf den Button ![Löschen](https://user-images.githubusercontent.com/57705514/98670184-9d671100-2352-11eb-9e6a-a37276c1807c.png) gelöscht werden. Die Auswahl muss anschließend durch einen weiteren Klick bestätigt werden, sodass die Georessource unwiderruflich gelöscht wird. 
+<p align="justify">Soll eine Georessource gelöscht werden, so muss diese zunächst durch einen Klick auf das Selektionsfenster ausgewählt werden. Anschließend kann diese per Klick auf den Button ![Löschen](https://user-images.githubusercontent.com/57705514/98670184-9d671100-2352-11eb-9e6a-a37276c1807c.png) gelöscht werden. Die Auswahl muss anschließend durch einen weiteren Klick bestätigt werden, sodass die Georessource unwiderruflich gelöscht wird. </p>
