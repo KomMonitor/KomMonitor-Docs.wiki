@@ -1,3 +1,3 @@
 <p align="justify">
-KomMonitor nutzt die Open Source Software Keycloak zwecks Nutzer- und Rollenmanagement. Nutzer und Rollen sowie deren Zuordnung kann direkt über die Administrations-Oberfläche der folgenden Keycloak Instanz erfolgen: https://keycloak.fbg-hsbo.de/auth/. In der Rollenverwaltung können die Rollen zu denen die Nutzer zugeordnet werden, angelegt werden. Hierbei ist ausschließlich der Name dieser Rolle notwendig. 
+KomMonitor nutzt die Open Source Software Keycloak zwecks Nutzer- und Rollenmanagement. Nutzer und Rollen sowie deren Zuordnung kann direkt über die Administrations-Oberfläche der folgenden Keycloak Instanz erfolgen: <a href=https://keycloak.fbg-hsbo.de/auth/>"https://keycloak.fbg-hsbo.de/auth/"</a>. In der Rollenverwaltung können die Rollen zu denen die Nutzer zugeordnet werden, angelegt werden. Hierbei ist ausschließlich der Name dieser Rolle notwendig. 
 </p>
