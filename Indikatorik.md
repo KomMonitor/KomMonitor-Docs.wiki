@@ -36,7 +36,7 @@ Abb.2: Indikatorentypen
 
 ### Leitindikatoren
 
-* <p align="justify">Durch die inhaltliche Ausrichtung auf fachspezifische oder fachübergreifende Fragestellungen und Herausforderungen können aus den als eigenständige _Indikatoren_ oder _Subindikatoren/Basisindikatoren_ vorliegenden Datensätze themenfeldspezifische bzw. themenfeldübergreifende <a href="https://github.com/KomMonitor/KomMonitor-Docs/wiki/Leitindikatoren">Leitindikatoren</a> entwickelt werden (Abb.1). Diese bilden latente Phänomene ab, die nicht direkt gemessen werden können, und stehen damit für komplexe Sachverhalte, die durch die Verknüpfung mehrerer Basisdaten oder Indikatoren konstruiert werden können.</p>
+* <p align="justify">Durch die inhaltliche Ausrichtung auf fachspezifische oder fachübergreifende Fragestellungen und Herausforderungen können aus den Basisindikatoren themenfeldspezifische bzw. themenfeldübergreifende <a href="https://github.com/KomMonitor/KomMonitor-Docs/wiki/Leitindikatoren">Leitindikatoren</a> entwickelt werden (Abb.1). Diese bilden latente Phänomene ab, die nicht direkt gemessen werden können, und stehen damit für komplexe Sachverhalte, die durch die Verknüpfung mehrerer Basisdaten oder Indikatoren konstruiert werden können.</p>
 
 
 
