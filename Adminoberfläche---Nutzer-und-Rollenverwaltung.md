@@ -16,7 +16,7 @@ KomMonitor nutzt die Open Source Software Keycloak zwecks Nutzer- und Rollenmana
 In den Einstellungen der Adminoberfläche können ebenfalls Beschränkungen zu einzelnen Funktionen für bestimmte Rollen der Weboberfläche gesetzt werden. Folgender Codeblock soll dazu als Beispiel dienen:
 </p>
 
-`[
+```[
     {
         "id": "indicatorConfig",
         "roles": []
@@ -65,7 +65,8 @@ In den Einstellungen der Adminoberfläche können ebenfalls Beschränkungen zu e
             "administrator"
         ]
     }
-]`
+]
+```
 
 <p align="justify">
 Anhand dieses Beispiels ist zu sehen, dass die Funktionen "dataimport" sowie "processing" nur der Rolle der Administratoren zur Verfügung stehen. Alle anderen Funktionen verfügen über keine Beschränkung
