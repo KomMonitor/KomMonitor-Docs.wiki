@@ -17,7 +17,8 @@ Standardmäßig kann unter "https://keycloak.<i>NamederInstanz</i>.de/auth/" die
 In den Einstellungen der Adminoberfläche können ebenfalls Beschränkungen zu einzelnen Funktionen für bestimmte Rollen der Weboberfläche gesetzt werden. Folgender Codeblock soll dazu als Beispiel dienen:
 </p>
 
-```[
+```javascript
+[
     {
         "id": "indicatorConfig",
         "roles": []
