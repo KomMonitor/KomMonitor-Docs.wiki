@@ -2,6 +2,9 @@
 
 Über die Adminoberfläche können Anpassungen an variablen Parametern des Web-Clients vorgenommen und gespeichert werden Die Editierungen erfolgen direkt im JavaScript-Format. Dies speichert die Konfiguration im Config Storage Service von KomMonitor, von dem die Daten beim Start der Anwendung geladen werden. Setzen Sie die Werte daher sorgfältig. 
 
+
+Tbd
+
 ```javascript
     try {
       
