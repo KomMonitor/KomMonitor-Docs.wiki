@@ -8,6 +8,7 @@ KomMonitor nutzt die Open Source Software Keycloak zwecks Nutzer- und Rollenmana
 ## Anbdindung von Keycloak / Konfiguration
 <p align="justify">
 Über die Adminoberfläche können die relevanten Parameter zur Anbindung an die Keycloak-Instanz gesetzt werden. Dies speichert die Konfiguration im Config Storage Service von KomMonitor, von dem die Daten beim Start der Anwendung geladen werden. Setzen Sie die Werte daher sorgfältig. 
+Standardmäßig kann unter "https://keycloak.<i>NamederInstanz</i>.de/auth/" die Administrationsoberfläche von Keycloak erreicht werden. Dort können Rollen angelegt werden und weitere detaillierte Einstellungen, bspw. zur erstmaligen Regestrierung der Nutzer oder aber auch Sicherheitseinstellungen festgelegt werden.
 </p>
 
 ## Widget-Konfiguration
