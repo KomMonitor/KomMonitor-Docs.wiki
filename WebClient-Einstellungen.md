@@ -1,6 +1,6 @@
- App Konfiguration
+ # App Konfiguration
 
-Über die Adminoberfläche können Anpassungen an variablen Parametern des Web-Clients vorgenommen und gespeichert werden Die Editierungen erfolgen direkt im JavaScript-Format. Dies speichert die Konfiguration im Config Storage Service von KomMonitor, von dem die Daten beim Start der Anwendung geladen werden. Setzen Sie die Werte daher sorgfältig. 
+<p align="justify">Über die Adminoberfläche können Anpassungen an variablen Parametern des Web-Clients vorgenommen und gespeichert werden Die Editierungen erfolgen direkt im JavaScript-Format. Dies speichert die Konfiguration im Config Storage Service von KomMonitor, von dem die Daten beim Start der Anwendung geladen werden. Setzen Sie die Werte daher sorgfältig. </p>
 
 
 Tbd
@@ -30,6 +30,12 @@ Tbd
       window.__env.VALID_START_DATE_PROPERTY_NAME = "validStartDate";
       window.__env.VALID_END_DATE_PROPERTY_NAME = "validEndDate";
       window.__env.indicatorDatePrefix = "DATE_";
+```
+
+<p align="justify"> Im folgenden Codeabschnitt können die Verbindungen zu den Komponenten von KomMonitor hergestellt werden.
+</p>
+
+```javascript
       // Data Management API URL
       window.__env.apiUrl = 'https://maps.smartdemography.de/data-management/management';
       // window.__env.apiUrl = 'http://localhost:8085/';
@@ -46,6 +52,12 @@ Tbd
       // window.__env.targetUrlToReachabilityService_OTP = 'http://localhost:8090/opentripplanner';
       // Data Imporert URL
       window.__env.targetUrlToImporterService = 'https://maps.smartdemography.de/data-importer/importer/';
+```
+
+<p align="justify"> In diesem Abschnitt werden Einstellungen zur kartographischen Anzeige festgelegt. Dies betrifft die geometrische Vereinfachung von Geometrien sowie die Begrenzung des Kartenausschnittes und der Zoomstufe
+</p>
+
+```javascript
       // optional geometry simplification (a feature of Data Management API)
       window.__env.simplifyGeometriesParameterName = "simplifyGeometries";
       // allowed values and meaning:
@@ -74,6 +86,11 @@ Tbd
         //   minZoomLevel: window.__env.minZoomLevel, // min zoom level for this layer (number between 1-20)
         //   maxZoomLevel: window.__env.maxZoomLevel // max zoom level for this layer (number between 1-20, greater than minZoomLevel)
         // },
+```
+<p align="justify"> In folgendem Abschnitt können die Hintergrundkarten als WMS eingebunden werden.
+</p>
+
+```javascript
         {
           name: "Open Street Map - Graustufen", 
           url: "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", 
@@ -147,10 +164,22 @@ Tbd
           maxZoomLevel: window.__env.maxZoomLevel 
         }
       ];
+```
+<p align="justify"> Festlegung des Indikators und de räumlichen Ebene, der standardmäßig beim Aufrufen des Portals dargesllt wird.
+
+</p>
+
+```javascript
       // starting indicator and spatial unit
       // if faulty values are provided, a random indicator will be displayed
       window.__env.initialIndicatorId = "e61762c4-8b11-4631-8dd5-9ae0a5fc6f99";
       window.__env.initialSpatialUnitName = "Stadtteilebene";
+```
+ <p align="justify"> Hier können diverse Einstellungen zur standardmäßigen Farbgebung im Portal festgelegt werden. Dies betrifft beispielsweise die Darstellung von Ausreißerwerten oder NoData.
+
+ </p>
+
+ ```javascript
      // various color settings
       window.__env.defaultColorForNoDataValues = "rgba(255,255,255,0)";
       window.__env.defaultBorderColorForNoDataValues = "black";
@@ -182,19 +211,37 @@ Tbd
       window.__env.defaultColorBrewerPaletteForBalanceDecreasingValues = "YlOrBr";
       window.__env.defaultColorBrewerPaletteForGtMovValues = "YlOrBr";
       window.__env.defaultColorBrewerPaletteForLtMovValues = "Blues";
+```
+<p align="justify"> Die voreingestellte Klassifizierungsmethode kann in diesem Abschnitt festgelegt werden. </p>
+
+```javascript
       // classification
       //allowesValues: equal_interval, quantile, jenks
       window.__env.defaultClassifyMethod = "equal_interval";
       // array of indicator name substring that shal be used to filter out / hide certain indicators by their name
       // e.g. set ["entwicklung"] to hide all indicators whose name contains the substring "entwicklung"
+```
+
+<p align="justify"> Falls einige Indikatoren oder Georessourcen im Portal eingespielt wurden, jedoch für <b>keine</b> Nutzerrolle einsehbar seien soll (bspw. wenn der Indikator lediglich für Skriptbasierte Berechnungszwecke genutzt werden soll), so kann dieser im Portal vollständig ausgeblendet werden.
+</p>
+
+```javascript
       // window.__env.arrayOfNameSubstringsForHidingIndicators = ["Standardabweichung", "Bevölkerung - ", "Soziale Lage - ", "Soziale Lage (Leitindikator)", "Sterberisiko", "mittlerer Bodenversiegelungsgrad"];
       window.__env.arrayOfNameSubstringsForHidingIndicators = [];
       // window.__env.arrayOfNameSubstringsForHidingIndicators = [];
       
       window.__env.arrayOfNameSubstringsForHidingGeoresources = [];
+```
+<p align="justify"> Das Portal verfügt über ein Begrüßungsfenster, welches bei einem erstmaligen Aufruf von KomMonitor erscheint. Dort ist eine Adresse für Feedback und Rückfragen hinterlegt. Diese Adresse kann in diesem Abschnitt angepasst werden. </p>
+
+```javascript
       // e-mail recipient for feedback mail
       window.__env.feedbackMailRecipient = "E.Holtmann@kreis-re.de";
       // window.__env.feedbackMailRecipient = "christian.danowski-buhren@hs-bochum.de";
+```
+<p align="justify"> Die voreingestellten Intervalle zum Update von Indikatoren, die Maßeinheiten sowie Indikatortypen können hier festgelegt werden: </p)>
+
+```javascript
       // config array of available options for choosing update interval of indicators
       window.__env.updateIntervalOptions = [
         {
@@ -275,6 +322,10 @@ Tbd
             value: "geojson"
         }
       ];
+```
+<p align="justify"> In KomMonitor können WMS Dienste nicht nur als Hintergrundkarten, sondern auch als Georessourcen eingebunden werden. Dies kann in diesem Abschnitt festgelegt werden </p>
+
+```javascript
       // array of available WMS datasets
       window.__env.wmsDatasets = [
         // {
