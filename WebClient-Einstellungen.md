@@ -2,8 +2,7 @@
 
 <p align="justify">Über die Adminoberfläche können Anpassungen an variablen Parametern des Web-Clients vorgenommen und gespeichert werden Die Editierungen erfolgen direkt im JavaScript-Format. Dies speichert die Konfiguration im Config Storage Service von KomMonitor, von dem die Daten beim Start der Anwendung geladen werden. Setzen Sie die Werte daher sorgfältig. </p>
 
-
-Tbd
+<p align="justify"> In diesem ersten Abschnitt können grundlegende Einstellungen zum WebClient festgelegt werden. Dies betrifft die aktivierung einer Debug-Konsole und der Keycloak-Komponente.</p>
 
 ```javascript
     try {
