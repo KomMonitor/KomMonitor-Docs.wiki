@@ -7,7 +7,7 @@
 # Anlegen eines Berechnungsskripts
 <p align="justify"> Um einen Indikator automatisch berechnen zu können, muss zunächst ein Indikator angelegt werden, welcher als "ZielIndikator" für die Berechnung fungieren soll. Dieser Indikator wird letztendlich im Portal angezeigt und automatisch aktualisiert. </br> Informationen, wie Sie einen neuen Indikator anlegen finden Sie unter <a href=https://github.com/KomMonitor/KomMonitor-Docs/wiki/Adminoberfl%C3%A4che---Verwaltung-von-Indikatoren>"Verwaltung von Inidkatoren"</a>. Dabei ist es wichtig, unter den <a href=https://github.com/KomMonitor/KomMonitor-Docs/wiki/Adminoberfl%C3%A4che---Verwaltung-von-Indikatoren>"Metadaten"</a> des Indikatoren als Fortführungstyp <i> automatisierte Berechnung durch KomMonitor </i> auszuwählen. Zudem muss eine Angabe der niedrigsten Raumebene erfolgen, für die der automatisiert berechenbare Indikator berechnet werden kann. Indikatorenwerte für höhere Raumebenen werden dabei automatisch aus den niedrigeren Ebenen aggregiert berechnet. </p>
 <p align="center">
-<img width="50%" alt="Indikatoren anlegen" src="Images/Indikatoren_Anlegen_Skript.png"></p>
+<img width="35%" alt="Indikatoren anlegen" src="Images/Indikatoren_Anlegen_Skript.png"></p>
 </br></br>
 <p align="justify"> Als nächstes können die Metadaten des Indikator-Skripts über eine generische Oberfläche, ähnlich dem Anlegen eines neuen Indikators, ausgefüllt werden:
 
