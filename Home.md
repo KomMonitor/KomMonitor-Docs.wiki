@@ -1,6 +1,6 @@
 # Home - Das Webportal KomMonitor
 
-<p align="justify">Willkommen zu <b>KomMonitor</b> - dem open-source Monitoringwerkzeug zur integrierten Stadtentwicklung</p>
+<p align="justify">Willkommen zu <b>KomMonitor</b> - dem Open Source Monitoringwerkzeug zur integrierten Stadtentwicklung</p>
 
 <p align="justify">Dieses Wiki ist dient der Dokumentation für Entwickler, die mit dem KomMonitor-Projekt arbeiten oder dazu beitragen.</p>
 
