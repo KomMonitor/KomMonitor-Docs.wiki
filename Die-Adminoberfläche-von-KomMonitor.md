@@ -5,7 +5,7 @@ Die Adminoberfläche gliedert sich in folgende Komponenten:
 
 
 
-|  Nutzer und Rollenverwaltung  |  Themenverwaltung | Geodatenverwaltung  |  Skripverwaltung   |  Einstellungen am Web-Client   |
+|  Nutzer und Rollenverwaltung  |  Themenverwaltung | Geodatenverwaltung  |  Skriptverwaltung   |  Einstellungen am Web-Client   |
 | :---:| :---: | :---: | :---: | :---: |
 |<p> <center> <img width="99" src="Images/Nutzer_Rollenverwaltung.png"></center> </p>|<p> <center> <img width="99" src="Images/Themenverwaltung.png"   width="99"></center> </p>|<p> <center> <img width="99" src="Images/Georessourcen.png"></center> </p>| <p> <center> <img width="99" src="Images/Skriptverwaltung.png"></center> </p>|<p> <center> <img width="99" src="Images/WebClient_Einstellungen.png"></center> </p>| 
 |  [Nutzer und Rollenverwaltung](../wiki/Adminoberfläche---Nutzer-und-Rollenverwaltung) | [Themenverwaltung](../wiki/Adminoberfläche---Themenverwaltung)  |  [Geodatenverwaltung](../wiki/Adminoberfläche-Geodatenverwaltung) | [Skriptverwaltung](../wiki/Adminoberfläche---Skriptverwaltung) | [WebClient Einstellungen](../wiki/WebClient-Einstellungen) |
