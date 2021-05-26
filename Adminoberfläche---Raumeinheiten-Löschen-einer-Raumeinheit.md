@@ -1,0 +1,2 @@
+<p align="justify">Soll eine Raumeinheit gelöscht werden, so muss diese zunächst durch einen Klick auf das Selektionsfenster ausgewählt werden. Anschließend kann diese per Klick auf den Button
+<img src="https://user-images.githubusercontent.com/57705514/98670184-9d671100-2352-11eb-9e6a-a37276c1807c.png"> gelöscht werden. Die Auswahl muss anschließend durch einen weiteren Klick bestätigt werden, sodass die Raumeinheit unwiderruflich gelöscht wird. Dabei werden auch sämtliche Indikatoren-Datensätze der angezeigten Raumeinheiten dauerhaft aus dem System entfernt.</p>
