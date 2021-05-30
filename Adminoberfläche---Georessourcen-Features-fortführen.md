@@ -40,7 +40,12 @@ Das Update kann erst ausgeführt werden, wenn bestimmte Bedingungen erfüllt sin
 
 Sind alle Bedingungen erfüllt lässt sich das Update ausführen. Dabei wird versucht, die einzelnen Georessourcen bzw. Zeilen nacheinander zu aktualisieren. Sollte ein Fehler auftreten, so beschränkt sich dieser auf die entsprechende Zeile, sodass die nachfolgenden Zeilen unabhängig davon aktualisiert werden können. Sobald für alle Zeilen ein Update versucht wurde erscheint ein Ergebnisfenster.
 
-<img src="Images/batch-update-ergebnis-georessourcen.png" style="display: block; margin-left: auto; margin-right: auto; width: 60%; border: solid #ddd 1px;">
+<p align="center">
+  <kbd>
+  <img src="Images/batch-update-ergebnis-georessourcen.png" width="60%">
+  </kbd>
+</p>
+
 <br />
 
 Durch Mausklick auf die rote Schaltfläche kann die Fehlermeldung angezeigt werden. Das Ergebnisfenster ist über die Schaltfläche `Ergebis anzeigen` erneut aufgerufen werden.
