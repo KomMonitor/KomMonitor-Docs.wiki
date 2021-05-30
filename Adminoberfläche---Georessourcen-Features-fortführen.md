@@ -42,7 +42,7 @@ Sind alle Bedingungen erfüllt lässt sich das Update ausführen. Dabei wird ver
 
 <p align="center">
   <kbd>
-  <img src="Images/batch-update-ergebnis-georessourcen.png" width="60%">
+  <img src="Images/batch-update-ergebnis-georessourcen.png">
   </kbd>
 </p>
 
