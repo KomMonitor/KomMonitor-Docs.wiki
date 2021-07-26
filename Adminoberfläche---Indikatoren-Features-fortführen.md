@@ -2,7 +2,7 @@
 
 # Fortführen mehrerer Indikatoren (Batch-Update)
 
-Ein gängiger Anwendungsfall ist die Fortführung einer Vielzahl an Indikatoren mit oft ähnlichen Parametern (Quellformat, Datentyp, Gültigkeitszeitraum, usw.). KomMonitor bietet speziell hierfür eine eigene Funktion mit dem Ziel, den Zeitaufwand der Konfiguration zu verringern. Anstatt dieselben Einstellungen für jeden Indikator vorzunehmen ist dies gebündelt in einer eigenen Tabelle möglich. Die Fortführung erfolgt dann nacheinander für alle Indikatoren, also als Stapelprozess (Batch).
+Ein gängiger Anwendungsfall ist die Fortführung einer Vielzahl an Indikatoren mit oft ähnlichen Parametern (Quellformat, Datentyp, Gültigkeitszeitraum, usw.). KomMonitor bietet speziell hierfür eine eigene Funktion mit dem Ziel, den Zeitaufwand der Konfiguration zu verringern. Anstatt dieselben Einstellungen für jeden Indikator vorzunehmen, ist dies gebündelt in einer eigenen Tabelle möglich. Die Fortführung erfolgt dann nacheinander für alle Indikatoren, also als Stapelprozess (Batch).
 
 Die Funktion ist über die Schaltfläche `Batch-Update` in der oberen rechten Ecke der Ansicht `Verwalten der Indikatoren` aufrufbar. Die Funktion öffnet sich in einem eigenen Fenster.
 
@@ -12,7 +12,7 @@ Wie auch bei der Fortführung eines Indikators ist die zentrale Aufgabe die Eing
   Der Name des Indikators, für die in dieser Zeile Einstellungen getroffen werden. Die Auswahl erfolgt über eine Dropdown-Liste. Bei geöffneter Liste kann die aktuelle Position auch durch Tastatureingaben gesteuert werden, ähnlich wie eine Suchfunktion.
 * `Mappingtabelle`
   * Bietet die Option eine zuvor exportierte Mappingtabelle zu importieren um die Felder dieser Zeile automatisch auszufüllen.
-* `Speichern`
+* `Mappingtabelle Speichern`
   * Ermöglicht es, die aktuellen Einstellungen dieser Zeile in eine Mappingtabelle zu exportieren.
 * `Zeitreihen-Mapping*`
   * Das Zeitreihen-Mapping erfolgt für jeden Indikator in einem eigenen Popup-Fenster, das über diese Spalte aufgerufen werden kann.
@@ -24,8 +24,7 @@ Neue Zeilen lassen sich über die entsprechende Schaltfläche unter der Tabelle 
 
 Es ist auch möglich die gesamte Batch-Liste zu exportieren und importieren. Dies geschieht über die Schaltflächen in der unteren linken Ecke.
 
-<b>Sowohl beim Import einer Batch-Liste als auch beim Import der Mappingtabelle gibt es eine Einschränkung. Sofern als `Datenquelltyp*` eine lokale Datei verwendet wird, kann diese die Auswahl dieser Datei aus Sicherheitsgründen nur durch den Benutzer erfolgen. Bei einem Import kann dieses Feld daher nicht programmatisch verändert werden. Daher ist, auch bei einem Import, die Spalte `Datei*` manuell auszufüllen.
-Beim Import einer Batch-Liste gilt dies genau genommen auch für die Spalte `Mappingtabelle`, wobei diese für ein Update nicht zwingend erforderlich ist.</b>
+<b>Sofern als `Datenquelltyp*` eine lokale Datei verwendet wird, kann diese die Auswahl dieser Datei aus Sicherheitsgründen nur durch den Benutzer erfolgen. Bei einem Import kann dieses Feld daher nicht programmatisch verändert werden. Daher ist, auch bei einem Import einer Batch-Liste, die Spalte `Datei*` manuell auszufüllen.</b>
 
 Über die Standardwert-Funktion unterhalb der Tabelle ist es möglich Standardwerte für nahezu alle Tabellenspalten zu setzen. Sofern die Checkbox aktiviert ist, wird der Wert für alle Zeilen gesetzt, unabhängig davon, ob zuvor etwas in dieser Zeile stand.
 Ist sie deaktiviert, werden nur leere Tabellenfelder überschrieben, sodass bereits eingetragene Werte erhalten bleiben. Die Eingabe ist nur möglich, wenn die entsprechende Spalte angezeigt wird und für mindestens eine Zeile der Tabelle nicht gesperrt (ausgegraut) ist.
@@ -49,4 +48,4 @@ Sind alle Bedingungen erfüllt lässt sich das Update ausführen. Dabei wird ver
 </p>
 <br />
 
-Durch Mausklick auf die rote Schaltfläche kann die Fehlermeldung angezeigt werden. Das Ergebnisfenster ist über die Schaltfläche `Ergebis anzeigen` erneut aufgerufen werden.
+Durch Mausklick auf die rote Schaltfläche kann die Fehlermeldung angezeigt werden. Das Ergebnisfenster ist über die Schaltfläche `Ergebis anzeigen` erneut aufrufbar.
