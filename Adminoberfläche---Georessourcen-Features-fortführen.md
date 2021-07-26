@@ -47,4 +47,4 @@ Sind alle Bedingungen erfüllt lässt sich das Update ausführen. Dabei wird ver
 
 <br />
 
-Durch Mausklick auf die rote Schaltfläche kann die Fehlermeldung angezeigt werden. Das Ergebnisfenster ist über die Schaltfläche `Ergebis anzeigen` erneut aufgerufbar.
+Durch Mausklick auf die rote Schaltfläche kann die Fehlermeldung angezeigt werden. Das Ergebnisfenster ist über die Schaltfläche `Ergebis anzeigen` erneut aufrufbar.
