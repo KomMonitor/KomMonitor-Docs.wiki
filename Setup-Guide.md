@@ -18,7 +18,7 @@ Alle Softwarekomponenten von KomMonitor sind **kostenfrei**. Je nach technischen
 * Für KomMonitor
   * ohne Openrouteservice empfehlen wir 8GB Arbeitsspeicher,
   * mit Openrouteservice (bspw. inklusive Straßen- und Wegenetz für das Land NRW) empfehlen wir 12GB.
-* Hinsichtlich CPU-Ausstattung kann sich eine höhere Taktfrequenz grundsätzlich positiv auf die Performance auswirken, eine grundsätzliche Mindestanforderung gibt es zunächst nicht.
+* Hinsichtlich CPU-Ausstattung kann sich eine höhere Taktfrequenz grundsätzlich positiv auf die Performance auswirken, eine generelle Mindestanforderung gibt es zunächst nicht.
 
 ## Installation
 Die Installation und der Betrieb der Komponenten kann manuell über ein Clonen der hier unter GitHub bereitgestellten Repositories erfolgen. Alternativ können Docker Container über Docker Hub bezogen werden: [https://hub.docker.com/u/kommonitor](https://hub.docker.com/u/kommonitor)
