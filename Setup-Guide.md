@@ -1,7 +1,7 @@
 # Setup Guide
 
 ## Generelle Hinweise
-Alle Softwarekomponenten von KomMonitor sind **kostenfrei**. Je nach technischen Hard- und Softwarevoraussetzungen, sind verschiedene Lösungen und Wege denkbar, um eine lauffähige KomMonitor-Umgebung einzurichten. Dies reicht vom eigentständigen Betrieb mit manueller Installtion der einzelnen Komponenten, über den zentralen Betrieb mehrerer Instanzen in einer Docker-Umgebung bis zur externen Bereitstellung über einen IT-Dienstleister.  
+Alle Softwarekomponenten von KomMonitor sind **kostenfrei**. Je nach technischen Hard- und Softwarevoraussetzungen sind verschiedene Lösungen und Wege denkbar, um eine lauffähige KomMonitor-Umgebung einzurichten. Dies reicht vom eigentständigen Betrieb mit manueller Installtion der einzelnen Komponenten, über den zentralen Betrieb mehrerer Instanzen in einer Docker-Umgebung bis zur externen Bereitstellung über einen IT-Dienstleister.  
 
 ## Benötigte Softwarekomponenten
 <img  align="right" width="550" src=https://user-images.githubusercontent.com/53268242/160401446-bb2095e4-fdb1-4bb0-aff3-ae1ecc59cc78.png>
