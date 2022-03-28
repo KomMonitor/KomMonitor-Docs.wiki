@@ -15,9 +15,9 @@ Alle Softwarekomponenten von KomMonitor sind **kostenfrei**. Je nach technischen
 
 ## Technische Voraussetzungen
 * Je nach Datenmenge sollten 50GB Festplattenspeicher zunächst ausreichend sein.
-Für KomMonitor
-* ohne Openrouteservice empfehlen wir 8GB Arbeitsspeicher,
-* mit Openrouteservice (bspw. inklusive Straßen- und Wegenetz für das Land NRW) empfehlen wir 12GB.
+* Für KomMonitor
+  * ohne Openrouteservice empfehlen wir 8GB Arbeitsspeicher,
+  * mit Openrouteservice (bspw. inklusive Straßen- und Wegenetz für das Land NRW) empfehlen wir 12GB.
 * Hinsichtlich CPU-Ausstattung kann sich eine höhere Taktfrequenz grundsätzlich positiv auf die Performance auswirken, eine grundsätzliche Mindestanforderung gibt es zunächst nicht.
 
 ## Installation
